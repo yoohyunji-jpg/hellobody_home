@@ -12,6 +12,15 @@
 <link rel="alternate" hreflang="ko" href="https://hellobody.co.kr/store/care/">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="store.css">
+<style>
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1.5px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink)}
+.opt:hover{border-color:var(--red)}
+.opt.main{border-color:var(--red);background:var(--pale)}
+.opt .t{flex:1}.opt .t b{display:block;font-size:1.02rem}.opt .t small{color:var(--muted);font-size:.86rem}
+.opt .pr{font-weight:800;font-size:1.1rem;white-space:nowrap}
+.opt .pr::after{content:" →";color:var(--red)}
+</style>
 </head>
 <body>
 <nav class="nav"><div class="in"><a class="logo" href="/en/">HELLOBODY</a><a class="back" href="/en/#store">← Store</a><div class="lang" aria-label="Language"><a href="/store/care/" lang="ko" hreflang="ko">KO</a><span class="on" aria-current="true">EN</span></div></div></nav>
@@ -38,16 +47,16 @@
     <h1>3-Month Care Toolkit</h1>
     <p class="lead">Breath · shoulders · feet · face. A few minutes a day for three months: say hello to one part of your body, then mark the day on the poster on your wall.</p>
     <ul class="facts">
-      <li><b>Includes</b><span>4 care posters (A3) · 1 guide (A4)</span></li>
+      <li><b>Includes</b><span>4 care posters (A3) · 1 guide (A4), as PDF</span></li>
       <li><b>Length</b><span>3 months, adding one body part each month</span></li>
       <li><b>Each day</b><span>All at once or spread through the day</span></li>
-      <li><b>Format</b><span>Instant PDF download · print at home or at a print shop</span></li>
       <li><b>Language</b><span>Posters in Korean, with simple drawings · QR videos in Korean</span></li>
     </ul>
-    <a class="btn go" data-pdf href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener">Buy the PDF <span data-pdf-price hidden></span></a>
-    <p class="note">After payment you can download the files right away. Mark each day with a pen in place of the stickers.</p>
-    <a class="btn line" href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener">Printed kit with stickers (Korea only)</a>
-    <p class="note">The printed kit ships within Korea. Send us a DM on Instagram to order.</p>
+    <div class="opts">
+      <a class="opt main" data-pdf="full" href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener"><span class="t"><b>Full 3-month PDF</b><small>Breath · shoulders · feet · face posters + guide</small></span><span class="pr" data-pdf-price="full">$9</span></a>
+      <a class="opt" data-pdf="free" href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener"><span class="t"><b>Try the breath poster first</b><small>Get month one by email</small></span><span class="pr">Free</span></a>
+    </div>
+    <p class="note">Download right after payment and print at A3. Mark each day with a pen. The printed kit with stickers ships within Korea only.</p>
   </div>
 </div>
 
@@ -108,21 +117,30 @@
     <details><summary>I have never exercised. Can I do this?</summary><p>Yes. The first month starts with breathing you can do sitting down. You can follow each movement in the QR videos.</p></details>
     <details><summary>What if I miss a day?</summary><p>That’s fine. Leave the square empty and carry on the next day. When all the squares are full, the month is done.</p></details>
     <details><summary>Can I do it if I have pain?</summary><p>If pain grows during a movement, stop. If you are under treatment, check with your doctor or therapist first. This toolkit supports everyday body care.</p></details>
+    <details><summary>What is the difference between the free poster and the full set?</summary><p>The free download is the month-one breath poster. The full set adds the shoulder, foot and face posters and the guide that sets the three-month order.</p></details>
     <details><summary>How do I get the files?</summary><p>After checkout you get a download link right away, by email as well. Print on A3 for the posters and A4 for the guide.</p></details>
   </div>
 </div></section>
 </main>
 
-<footer class="foot"><div class="in">HELLOBODY · Creative Wellness, Korea · <a href="https://instagram.com/hellobody_e" target="_blank" rel="noopener">@hellobody_e</a> · <a href="mailto:yoohyunji@gmail.com">yoohyunji@gmail.com</a></div></footer>
+<footer class="foot"><div class="in">HELLOBODY · <a href="https://instagram.com/hellobody_e" target="_blank" rel="noopener">@hellobody_e</a> · <a href="mailto:yoohyunji@gmail.com">yoohyunji@gmail.com</a></div></footer>
 
 <div class="bar"><div class="t"><b>3-Month Care Toolkit</b><span>PDF · instant download</span></div><a class="btn go" data-pdf href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener">Buy PDF</a></div>
 
 <script>
-/* Gumroad product URL and price. When empty, the button opens an Instagram DM. */
-const PDF = { url: '', price: '' };   // e.g. { url: 'https://hellobody.gumroad.com/l/xxxx', price: '$9' }
-document.querySelectorAll('[data-pdf]').forEach(a => { if (PDF.url) a.href = PDF.url; });
-document.querySelectorAll('[data-pdf-price]').forEach(s => { if (PDF.price) { s.textContent = '· ' + PDF.price; s.hidden = false; } });
-if (PDF.url && PDF.url.includes('gumroad')) { const s = document.createElement('script'); s.src = 'https://gumroad.com/js/gumroad.js'; document.body.appendChild(s); }
+/* Gumroad product URLs. full = 4 posters + guide, free = breath poster ($0 product). Empty URL opens an Instagram DM. */
+const PDF = {
+  full: { url: '', price: '$9' },
+  free: { url: '' },
+};
+/* Printed kit: Korea only */
+const BUY = { pay: '' };
+
+let gum = false;
+document.querySelectorAll('[data-pdf]').forEach(a => { const p = PDF[a.dataset.pdf]; if (p && p.url) { a.href = p.url; gum = gum || p.url.includes('gumroad'); } });
+document.querySelectorAll('[data-pdf-price]').forEach(s => { const p = PDF[s.dataset.pdfPrice]; if (p && p.price) s.textContent = p.price; });
+document.querySelectorAll('[data-buy]').forEach(a => { if (BUY.pay) a.href = BUY.pay; });
+if (gum) { const s = document.createElement('script'); s.src = 'https://gumroad.com/js/gumroad.js'; document.body.appendChild(s); }
 document.querySelectorAll('[data-gal]').forEach(g => {
   const main = g.querySelector('.main img');
   g.querySelectorAll('.thumbs button').forEach(b => b.addEventListener('click', () => {
