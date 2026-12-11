@@ -19,6 +19,10 @@
 .opt .t{flex:1}.opt .t b{display:block;font-size:1.02rem}.opt .t small{color:var(--muted);font-size:.86rem}
 .opt .pr{font-weight:800;font-size:1.1rem;white-space:nowrap}
 .opt .pr::after{content:" →";color:var(--red)}
+.kr-pay{margin-top:4px;padding:14px 16px;border-radius:12px;background:#F7F4F1;font-size:.86rem;color:var(--muted);line-height:1.65}
+.kr-pay b{color:var(--ink)}
+.kr-pay p{margin-top:6px}
+.kr-pay a{font-weight:700}
 </style>
 </head>
 <body>
@@ -50,6 +54,11 @@
     <div class="opts">
       <a class="opt main" data-pdf="set" href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener"><span class="t"><b>5장 세트</b><small>전체 40 한 장 + 단계별 4장</small></span><span class="pr" data-pdf-price="set">12,900원</span></a>
       <a class="opt" data-pdf="one" href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener"><span class="t"><b>전체 포스터 1장</b><small>40가지를 한 장에</small></span><span class="pr" data-pdf-price="one">6,900원</span></a>
+    </div>
+    <div class="kr-pay">
+      <b>결제 안내</b>
+      <p>버튼을 누르면 Gumroad 결제창이 열려요. 화면은 영어지만 이름 · 이메일 · 카드번호만 넣으면 돼요. <b>해외 결제가 되는 카드</b>(VISA · Mastercard 등)로 결제하면 바로 PDF를 받고, 메일로도 링크가 와요.</p>
+      <p>카카오페이 · 계좌이체 · 국내 전용 카드로 사고 싶다면 <a data-kr href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener">국내 결제로 구매하기 →</a> 결제 확인 후 메일로 PDF를 보내 드려요.</p>
     </div>
     <p class="note">A2는 일반 프린터로는 어려워 인쇄소 출력을 권해요. 인쇄된 포스터가 필요하면 <a data-buy href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener">DM으로 문의</a>해 주세요.</p>
   </div>
@@ -94,7 +103,7 @@
 
 <footer class="foot"><div class="in">헬로바디 · <a href="https://instagram.com/hellobody_e" target="_blank" rel="noopener">@hellobody_e</a> · <a href="/">hellobody.co.kr</a></div></footer>
 
-<div class="bar"><div class="t"><b>자세를 바꾸는 방법 40</b><span data-price-bar>A3 5장 · PDF 바로 받기</span></div><a class="btn go" data-pdf href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener">구매하기</a></div>
+<div class="bar"><div class="t"><b>자세를 바꾸는 방법 40</b><span>5장 세트 <span data-pdf-price="set">12,900원</span></span></div><a class="btn go" data-pdf="set" href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener">PDF 받기</a></div>
 
 <script>
 /* ▼ Gumroad 상품 주소를 넣으면 버튼이 결제창으로 연결됩니다. 비어 있으면 인스타그램 DM으로 연결됩니다.
@@ -118,6 +127,10 @@ document.querySelectorAll('[data-gal]').forEach(g => {
     g.querySelectorAll('.thumbs button').forEach(x => x.setAttribute('aria-current', x === b));
   }));
 });
+
+/* ▼ 국내 결제(페이앱) 링크. 카카오페이·계좌이체용. 비어 있으면 DM으로 연결됩니다. 결제 확인 후 PDF를 메일로 보내 주세요. */
+const KR = { pay: '' };
+document.querySelectorAll('[data-kr]').forEach(a => { if (KR.pay) a.href = KR.pay; });
 </script>
 </body>
 </html>
