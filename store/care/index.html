@@ -62,7 +62,6 @@
     <div class="kr-pay">
       <b>결제 안내</b>
       <p>버튼을 누르면 Gumroad 결제창이 열려요. 화면은 영어지만 이름 · 이메일 · 카드번호만 넣으면 돼요. <b>해외 결제가 되는 카드</b>(VISA · Mastercard 등)로 결제하면 바로 PDF를 받고, 메일로도 링크가 와요.</p>
-      <p>카카오페이 · 계좌이체 · 국내 전용 카드로 사고 싶다면 <a data-kr href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener">국내 결제로 구매하기 →</a> 결제 확인 후 메일로 PDF를 보내 드려요.</p>
     </div>
     <p class="note">결제하면 바로 내려받아 집에서 A3로 출력해요. 칸은 펜으로 채워요. 스티커가 든 실물 키트는 <a data-buy href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener">DM으로 문의</a>해 주세요.</p>
   </div>
@@ -157,9 +156,6 @@ document.querySelectorAll('[data-gal]').forEach(g => {
   }));
 });
 
-/* ▼ 국내 결제(페이앱) 링크. 카카오페이·계좌이체용. 비어 있으면 DM으로 연결됩니다. 결제 확인 후 PDF를 메일로 보내 주세요. */
-const KR = { pay: '' };
-document.querySelectorAll('[data-kr]').forEach(a => { if (KR.pay) a.href = KR.pay; });
 </script>
 </body>
 </html>
