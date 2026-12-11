@@ -107,7 +107,7 @@ const PDF = {
 const BUY = { pay: '' };
 
 let gum = false;
-document.querySelectorAll('[data-pdf]').forEach(a => { const p = PDF[a.dataset.pdf]; if (p && p.url) { a.href = p.url; gum = gum || p.url.includes('gumroad'); } });
+document.querySelectorAll('[data-pdf]').forEach(a => { const p = PDF[a.dataset.pdf]; if (p && p.url) { a.href = p.url; if (p.url.includes('gumroad')) { gum = true; a.removeAttribute('target'); } } });
 document.querySelectorAll('[data-pdf-price]').forEach(s => { const p = PDF[s.dataset.pdfPrice]; if (p && p.price) s.textContent = p.price; });
 document.querySelectorAll('[data-buy]').forEach(a => { if (BUY.pay) a.href = BUY.pay; });
 if (gum) { const s = document.createElement('script'); s.src = 'https://gumroad.com/js/gumroad.js'; document.body.appendChild(s); }
