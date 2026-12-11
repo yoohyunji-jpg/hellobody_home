@@ -1,435 +1,337 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="light only">
-<meta name="supported-color-schemes" content="light">
-<meta name="theme-color" content="#FFFFFF">
-<title>유현지 · HelloBody — 몸을 연구하고, 만듭니다</title>
-<meta name="description" content="30년간 몸을 연구해온 유현지. 무용에서 시작해 여러 관점을 통과했고, 그 연구를 AXIS·무릎 튼튼반·콘텐츠로 만들어냅니다.">
-<meta property="og:title" content="유현지 · HelloBody">
-<meta property="og:description" content="몸을 연구하고, 만드는 사람.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>헬로바디 HELLOBODY</title>
+<meta name="claude:search" content="헬로바디의 홈페이지. "내 삶에 맞는 몸 돌봄"을 내걸고, 만든 솔루션(프로그램·콘텐츠·도구)과 스토어, 그 바탕이 된 연구(호흡·정렬·근육, 사람을 보는 네 가지 기준), 출발점이 된 질문, 대표 소개를 차례로 담았다. 흰 바탕에 빨간 정렬선이 그어진, 정면으로 선 사람 윤곽 그림이 첫 화면을 차지하는 브랜드 사이트.">
+<meta name="description" content="내 삶에 맞는 몸 돌봄. 각자의 삶 속에서 몸을 돌보는 방법을 연구하고, 누구나 쓸 수 있게 만듭니다.">
+<meta property="og:title" content="헬로바디 — 내 삶에 맞는 몸 돌봄">
+<meta property="og:description" content="호흡 → 정렬 → 근육. 프로그램 · 콘텐츠 · 앱 · 테크 · 툴킷">
+<link rel="alternate" hreflang="en" href="https://hellobody.co.kr/en/">
+<meta property="og:image" content="https://hellobody.co.kr/b2b/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <style>
-  /* 다크모드 자동 반전 차단 — 인앱 브라우저(인스타/카카오) 대응 */
-  :root{color-scheme:light only}
-  html{color-scheme:light only;background:#FFFFFF}
-  @media (prefers-color-scheme:dark){
-    :root{color-scheme:light only}
-    html,body{background:#FFFFFF !important;color:#3D3A33 !important}
-  }
-  :root{
-    --bg:#FFFFFF;
-    --bg2:#FAF8F5;        /* 아주 미세한 온기 — 섹션 구분용 */
-    --ink:#1C1A16;        /* 따뜻한 먹색 (순수 검정 아님) */
-    --body:#3D3A33;
-    --red:#A8382B;
-    --gold:#8C6F35;
-    --mute:#8B8578;
-    --line:#E4E0D8;
-    --line2:#D6D1C6;
-    --sans:'Noto Sans KR',sans-serif;
-    --mono:'Space Grotesk',sans-serif;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--body);font-family:var(--sans);
-    font-weight:400;line-height:1.8;word-break:keep-all;
-    -webkit-font-smoothing:antialiased;overflow-x:hidden}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 34px}
-  @media(max-width:640px){.wrap{padding:0 22px}}
-  a{color:inherit}
-  ::selection{background:var(--red);color:#fff}
+/* VOICE everyday brand site, calm and exact, one strong red
+   IDEA the alignment line: a red plumb line through ear, shoulder and hip, as on the AXIS result card
+   PICTURE a standing figure outline in front view, axis line drawn through it, axis line drawn through it, breath rings at the ribs, labelled 호흡 · 정렬 · 근육
+   COLOUR pure white ground, near-black ink, HelloBody red #D2302C, pale red #FBEFEE fields
+   TYPE Pretendard throughout
+   LAYOUT laptop: title left, figure right, then full-width bands; phone: title, figure, bands stacked */
+:root{--bg:#FFFFFF;--ink:#1E1A1A;--muted:#6B6363;--line:#ECE6E5;--red:#D2302C;--pale:#FBEFEE;--skin:#F4ECEA;--ok:#2F7D5B;--wait:#A06A12;
+--display:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;--body:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--body);word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--red)}
+h1,h2,h3,h4{font-family:var(--display);font-weight:700;margin:0;line-height:1.2;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+.in{max-width:1120px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+.band{padding-block:clamp(56px,8vw,96px)}
+h2{font-size:clamp(1.9rem,5.5vw,2.8rem);margin-bottom:12px}
+.sub{color:var(--muted);font-size:1.05rem;max-width:56ch}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:6px}
 
-  .reveal{opacity:0;transform:translateY(20px);transition:.85s cubic-bezier(.2,.7,.2,1)}
-  .reveal.in{opacity:1;transform:none}
-  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav .in{display:flex;align-items:center;gap:20px;padding-block:12px}
+.logo{flex:none;font-family:var(--body);font-weight:900;letter-spacing:.02em;color:var(--red);text-decoration:none}
+.links{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;margin-left:auto;padding-left:4px}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;color:var(--muted);text-decoration:none;font-size:.92rem;padding:6px 0}
+.lang{flex:none;display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:.76rem;font-weight:700;letter-spacing:.03em}
+.lang a,.lang span{padding:4px 9px;text-decoration:none;color:var(--muted);line-height:1.4}
+.lang .on{background:var(--ink);color:#fff}
 
-  /* ---- header ---- */
-  header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s;background:transparent}
-  header.solid{background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{font-weight:900;font-size:18px;letter-spacing:-.3px;text-decoration:none;color:var(--ink)}
-  .brand .ax{color:var(--red)}
-  .nav-mid{display:flex;gap:26px;font-family:var(--mono);font-size:12.5px;letter-spacing:.5px;color:var(--ink)}
-  .nav-mid a{text-decoration:none;opacity:.7;transition:.2s}
-  .nav-mid a:hover{opacity:1;color:var(--red)}
-  @media(max-width:720px){.nav-mid{display:none}}
-  .nav-ig{display:inline-flex;align-items:center;justify-content:center;
-    width:36px;height:36px;text-decoration:none;transition:.25s}
-  .nav-ig svg{width:20px;height:20px;stroke:var(--ink);transition:.25s}
-  .nav-ig:hover svg{stroke:var(--red)}
+/* hero */
+.hero{display:grid;gap:12px;align-items:center;padding-block:36px 24px}
+@media(min-width:820px){.hero{grid-template-columns:1.2fr 1fr;gap:40px;padding-block:56px 40px}}
+.hero h1{font-size:clamp(2.8rem,10vw,4.4rem);line-height:1.1}
+.hero h1 b{color:var(--red);font-weight:700}
+.hero .sub{margin-top:18px}
+.fig{width:100%;max-width:430px;justify-self:center}
+.fig svg{width:100%;height:auto;display:block}
+.fig text{font-family:var(--display);font-weight:700;font-size:42px;fill:var(--ink)}
+.fig .tl{font-family:var(--body);font-weight:400;font-size:23px;fill:var(--muted)}
+/* 정렬선이 위에서 아래로 그려지고, 표시가 차례로 나타남 */
+.fig .axis{animation:draw 1.4s cubic-bezier(.6,.1,.3,1) .3s both}
+.fig .a1,.fig .a2,.fig .a3{animation:show .6s ease both}
+.fig .a2{animation-delay:1.5s}.fig .a1{animation-delay:1.9s}.fig .a3{animation-delay:2.2s}
+@keyframes draw{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes show{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.fig .axis,.fig .a1,.fig .a2,.fig .a3{animation:none}}
 
-  /* ---- hero ---- */
-  .hero{padding:158px 0 96px;background:var(--bg)}
-  .hero .eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:2px;color:var(--red);
-    display:flex;align-items:center;gap:11px;margin-bottom:28px}
-  .hero .eyebrow::before{content:"";width:32px;height:1px;background:var(--red)}
-  .hero h1{font-weight:900;letter-spacing:-2.6px;font-size:clamp(44px,8vw,94px);line-height:1.04;
-    margin-bottom:24px;color:var(--ink)}
-  .hero h1 .ax{color:var(--red)}
-  .hero .tagline{font-size:clamp(17px,2.3vw,25px);font-weight:300;line-height:1.65;max-width:27ch;
-    margin-bottom:40px;color:var(--body)}
-  .hero .tagline b{font-weight:700;color:var(--ink)}
-  .hero-meta{display:flex;gap:32px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;
-    letter-spacing:.6px;color:var(--mute);padding-top:26px;border-top:1px solid var(--line)}
+/* order band */
+.order{background:var(--red);color:#fff}
+.order h2{color:#fff}
+.order .sub{color:rgba(255,255,255,.88)}
+.steps{display:grid;gap:14px;margin-top:36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.step{border-top:2px solid rgba(255,255,255,.55);padding-top:18px}
+.step .w{font-family:var(--display);font-weight:700;font-size:clamp(2.6rem,9vw,4rem);line-height:1}
+.step .w small{font-family:var(--body);font-size:.95rem;font-weight:700;opacity:.8;margin-left:8px;letter-spacing:0}
+.step p{margin-top:12px;color:rgba(255,255,255,.92)}
+.note-w{margin-top:32px;padding:18px 20px;background:rgba(255,255,255,.12);border-radius:14px}
+.note-w b{font-family:var(--display);font-size:1.15rem}
 
-  /* ---- section shell ---- */
-  section{padding:100px 0;background:var(--bg)}
-  @media(max-width:640px){section{padding:70px 0}}
-  .alt{background:var(--bg2)}
-  .num{font-family:var(--mono);font-size:13px;color:var(--red);letter-spacing:1.2px;margin-bottom:22px}
-  .stitle{font-weight:900;letter-spacing:-1.4px;font-size:clamp(27px,4.1vw,48px);line-height:1.22;
-    max-width:20ch;color:var(--ink)}
-  .stitle .thin{font-weight:300}
-  .stitle .hl{color:var(--red)}
-  .slead{font-size:clamp(15px,1.5vw,17px);font-weight:300;max-width:58ch;margin-top:24px;color:var(--body)}
-  .slead b{color:var(--red);font-weight:700}
+/* questions */
+.qgrid{display:grid;gap:12px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.q{border:1px solid var(--line);border-radius:18px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:10px;background:#fff}
+.q.big{background:var(--pale);border-color:transparent}
+.q .mark{font-family:var(--display);font-weight:700;color:var(--red);font-size:2rem;line-height:1}
+.q h3{font-size:1.25rem;line-height:1.4}
+.q.big h3{font-size:clamp(1.35rem,3.6vw,1.6rem)}
+.q p{color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-family:var(--body);font-size:.75rem;font-weight:700;color:var(--wait);border:1px solid var(--wait);border-radius:6px;padding:0 6px;vertical-align:4px;margin-left:6px}
 
-  /* ---- 01 WHO ---- */
-  .edu{margin-top:52px;border-top:1px solid var(--line2)}
-  .edu-row{display:grid;grid-template-columns:140px 1fr;gap:28px;padding:26px 0;
-    border-bottom:1px solid var(--line);align-items:baseline}
-  .edu-row .yr{font-family:var(--mono);font-size:12px;color:var(--red);letter-spacing:.6px}
-  .edu-row h4{font-size:19px;font-weight:700;letter-spacing:-.3px;margin-bottom:5px;color:var(--ink)}
-  .edu-row p{font-size:14.5px;font-weight:300;color:var(--mute);line-height:1.75}
-  @media(max-width:640px){.edu-row{grid-template-columns:1fr;gap:6px}}
+/* people */
+.people{display:grid;gap:12px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.tile{border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:16px}
+.tile h3{font-size:1.25rem}
+.sw{display:grid;grid-template-columns:1fr 1fr;background:var(--pale);border-radius:999px;padding:4px;font-size:.88rem;text-align:center}
+.sw span{padding:8px 4px;border-radius:999px;color:var(--muted)}
+.sw span:first-child{background:#fff;color:var(--ink);font-weight:700;box-shadow:0 1px 0 var(--line)}
+.lead-note{margin-top:20px;display:flex;gap:14px;align-items:flex-start;padding:20px;border-radius:18px;background:var(--ink);color:#fff}
+.lead-note b{font-family:var(--display);font-size:1.2rem;display:block;margin-bottom:4px}
+.lead-note p{color:rgba(255,255,255,.8);font-size:.95rem}
+.lead-note .dot{flex:none;width:12px;height:12px;border-radius:50%;background:var(--red);margin-top:8px}
 
-  .persp{margin-top:46px;border-left:2px solid var(--red);padding:4px 0 4px 26px}
-  .persp .lab{font-family:var(--mono);font-size:12px;letter-spacing:1.2px;color:var(--red);margin-bottom:16px}
-  .persp-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-  .tag{font-size:13.5px;font-weight:500;color:var(--ink);border:1px solid var(--line2);
-    padding:7px 15px;letter-spacing:-.2px;border-radius:2px}
-  .persp p{font-size:15px;font-weight:300;line-height:1.85;max-width:62ch}
-  .persp p b{color:var(--red);font-weight:700}
+/* make */
+.make{background:var(--pale)}
+.cols{display:grid;gap:14px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.col{background:#fff;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.col-h{display:flex;align-items:center;gap:14px}
+.ico{flex:none;width:48px;height:48px;border-radius:14px;background:var(--red);display:grid;place-items:center}
+.ico svg{width:26px;height:26px}
+.col-h h3{font-size:1.45rem}
+.col-h small{display:block;font-family:var(--body);font-size:.85rem;color:var(--muted);font-weight:400;letter-spacing:0}
+.row{display:grid;gap:2px;padding-top:12px;border-top:1px solid var(--line)}
+.row .t{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.row h4{font-size:1.08rem}
+.row p{color:var(--muted);font-size:.92rem}
+.row a{font-size:.88rem;font-weight:700;text-decoration:none}
+.st{flex:none;font-size:.72rem;font-weight:700;border-radius:999px;padding:1px 9px;border:1px solid;white-space:nowrap}
+.on{color:var(--ok)}.wait{color:var(--wait)}.soon{color:var(--red)}
 
-  /* ---- 02 TURNING POINT ---- */
-  .turn{margin-top:48px;border-left:2px solid var(--red);padding-left:28px;max-width:64ch}
-  .turn-q{font-size:clamp(20px,2.4vw,28px);font-weight:700;letter-spacing:-.6px;line-height:1.5;
-    margin-bottom:18px;color:var(--ink)}
-  .turn-q .hl{color:var(--red)}
-  .turn p{font-size:15.5px;font-weight:300;line-height:1.9}
-  .turn p b{color:var(--red);font-weight:700}
+/* store */
+.store{display:grid;gap:14px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.prod{border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.art{height:200px;display:grid;place-items:center;overflow:hidden}
+.prod{text-decoration:none;color:inherit;transition:transform .2s}
+.prod:hover{transform:translateY(-3px)}
+.art.img{height:auto;aspect-ratio:3/4;background:#F6F1EA;position:relative}
+.art.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+.art.img.fit img{object-fit:contain;padding:18px 0}
+.prod .st{align-self:flex-start}
+.buy.line{border:1.5px solid var(--ink);color:var(--ink)}
+.art.p{background:var(--pale)}
+.art.c{background:var(--red)}
+.art.a{background:#F4F1F0}
+.days{display:grid;grid-template-columns:repeat(10,13px);gap:4px;padding:16px;background:#fff;border-radius:6px;box-shadow:0 2px 0 var(--line)}
+.days i{width:13px;height:13px;border-radius:3px;background:var(--line)}
+.days i.f{background:var(--red)}
+.fan{position:relative;width:150px;height:150px}
+.fan i{position:absolute;inset:10px 30px;background:#fff;border-radius:10px;box-shadow:0 2px 0 rgba(0,0,0,.08)}
+.fan i:nth-child(1){transform:rotate(-14deg)}
+.fan i:nth-child(2){transform:rotate(-2deg)}
+.fan i:nth-child(3){transform:rotate(11deg);display:grid;place-items:center;font-family:var(--display);font-weight:700;color:var(--red);font-size:1.6rem}
+.phone{width:96px;height:172px;border-radius:20px;background:var(--ink);padding:9px;display:flex}
+.phone div{flex:1;background:#fff;border-radius:13px;padding:14px 10px;display:flex;flex-direction:column;gap:7px}
+.phone b{font-family:var(--display);font-size:.8rem;color:var(--red)}
+.phone i{height:5px;border-radius:3px;background:var(--line)}
+.prod .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.prod h3{font-size:1.2rem}
+.prod p{color:var(--muted);font-size:.93rem}
+.price{font-weight:700;font-variant-numeric:tabular-nums}
+.buy{margin-top:auto;display:block;text-align:center;padding:12px;border-radius:12px;font-weight:700;text-decoration:none;min-height:46px}
+.buy.go{background:var(--red);color:#fff}
+.buy.off{border:1px dashed #D8CFCD;color:var(--muted)}
 
-  /* ---- 02 WHY ---- */
-  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:52px}
-  .why-cell{border-top:2px solid var(--ink);padding-top:24px}
-  .why-cell .n{font-family:var(--mono);font-size:12px;color:var(--red);letter-spacing:1.2px;margin-bottom:14px}
-  .why-cell h4{font-size:21px;font-weight:900;letter-spacing:-.4px;margin-bottom:11px;color:var(--ink)}
-  .why-cell p{font-size:14.5px;font-weight:300;line-height:1.85}
-  @media(max-width:820px){.why-grid{grid-template-columns:1fr;gap:0}
-    .why-cell{padding-bottom:26px;border-top:1px solid var(--line);padding-top:22px}
-    .why-cell:first-child{border-top:2px solid var(--ink)}}
-  .why-note{margin-top:46px;border-left:2px solid var(--red);padding-left:26px;max-width:62ch}
-  .why-note .q{font-size:clamp(19px,2.2vw,25px);font-weight:700;letter-spacing:-.5px;
-    line-height:1.55;margin-bottom:14px;color:var(--ink)}
-  .why-note .q .hl{color:var(--red)}
-  .why-note p{font-size:15px;font-weight:300;line-height:1.85}
+/* numbers */
+.nums{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));border-top:2px solid var(--ink);padding-top:24px}
+.nums b{display:block;font-family:var(--display);font-size:clamp(2.6rem,8vw,3.6rem);line-height:1;color:var(--red);font-variant-numeric:tabular-nums;white-space:nowrap}
+.nums span{color:var(--muted);font-size:.95rem}
 
-  /* ---- 03 WHAT ---- */
-  .prods{margin-top:56px;display:grid;grid-template-columns:repeat(2,1fr);gap:0;
-    border-top:1px solid var(--line2);border-left:1px solid var(--line2)}
-  .prod{padding:38px 34px;border-right:1px solid var(--line2);border-bottom:1px solid var(--line2);
-    display:flex;flex-direction:column;min-height:250px;transition:.3s;background:var(--bg)}
-  .prod:hover{background:var(--bg2)}
-  .prod .pn{font-family:var(--mono);font-size:11.5px;color:var(--red);letter-spacing:1.2px;margin-bottom:18px}
-  .prod h3{font-size:26px;font-weight:900;letter-spacing:-.8px;margin-bottom:6px;color:var(--ink)}
-  .prod .kind{font-size:12px;font-family:var(--mono);color:var(--gold);letter-spacing:.8px;margin-bottom:16px}
-  .prod p{font-size:14.5px;font-weight:300;line-height:1.85;flex:1}
-  .prod .meta{margin-top:20px;padding-top:15px;border-top:1px solid var(--line);
-    font-family:var(--mono);font-size:12px;color:var(--mute);letter-spacing:.4px}
-  .prod .meta b{color:var(--red);font-weight:700}
-  @media(max-width:720px){.prods{grid-template-columns:1fr}.prod{min-height:auto}}
+/* about */
+.about{display:grid;gap:28px;margin-top:32px}
+@media(min-width:820px){.about{grid-template-columns:1.1fr 1fr;gap:48px}}
+.tl{list-style:none;padding:0;margin:18px 0 0}
+.tl li{display:grid;grid-template-columns:100px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:.95rem}
+.tl .y{color:var(--muted);font-size:.85rem;padding-top:2px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pills span{padding:4px 12px;border-radius:999px;background:var(--pale);font-size:.88rem}
+.turn{border-radius:20px;padding:26px;background:var(--ink);color:#fff;align-self:start}
+.turn h3{font-size:1.5rem;margin-bottom:12px}
+.turn h3 b{color:#FF7A6E;font-weight:700}
+.turn p{color:rgba(255,255,255,.82)}
+.cams{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.cams div{border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:12px;font-size:.88rem;color:rgba(255,255,255,.82)}
+.cams b{display:block;font-family:var(--display);color:#fff;font-size:1rem}
 
-  /* ---- 04 CONTINUE ---- */
-  .cont-inner{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:44px}
-  .cont-inner p{font-size:16px;font-weight:300;line-height:1.9;margin-bottom:18px}
-  .cont-inner p b{color:var(--red);font-weight:700}
-  .loop{width:100%;height:auto;display:block;max-width:420px;margin:0 auto}
-  @media(max-width:820px){.cont-inner{grid-template-columns:1fr;gap:36px}}
-
-  /* ---- contact ---- */
-  .contact{text-align:center;border-top:1px solid var(--line2);padding:92px 0}
-  .contact h2{font-size:clamp(25px,3.5vw,42px);font-weight:900;letter-spacing:-1.2px;
-    line-height:1.32;margin-bottom:14px;color:var(--ink)}
-  .contact .csub{font-size:15px;font-weight:300;color:var(--mute);margin-bottom:34px}
-  .contact .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .ibtn{display:inline-flex;align-items:center;gap:11px;
-    font-family:var(--mono);font-weight:700;font-size:13.5px;letter-spacing:.4px;
-    border:1.5px solid var(--ink);color:var(--ink);padding:14px 26px;
-    text-decoration:none;transition:.25s}
-  .ibtn svg{width:19px;height:19px;flex-shrink:0}
-  .ibtn:hover{background:var(--red);border-color:var(--red);color:#fff}
-  .ibtn:hover svg{stroke:#fff}
-  .ibtn svg{stroke:var(--ink);transition:.25s}
-
-  /* clickable instagram product card */
-  a.prod{text-decoration:none;color:inherit}
-  a.prod:hover h3{color:var(--red)}
-  .prod .go{display:inline-flex;align-items:center;gap:7px;margin-top:14px;
-    font-family:var(--mono);font-size:12px;color:var(--red);letter-spacing:.5px;font-weight:700}
-
-  footer{border-top:1px solid var(--line);padding:34px 0}
-  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
-    font-family:var(--mono);font-size:11.5px;letter-spacing:.5px;color:var(--mute)}
+/* contact */
+.contact{display:grid;gap:12px;margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.ct{border:1px solid var(--line);border-radius:18px;padding:20px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:4px}
+.ct small{color:var(--muted);font-size:.82rem}
+.ct b{font-size:1.1rem}
+.ct span{color:var(--red);font-size:.9rem;font-weight:700}
+footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align:center;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
+footer b{color:var(--red);font-weight:900}
 </style>
 </head>
 <body>
 
-<header id="hdr">
-  <div class="wrap nav">
-    <a href="#" class="brand">Hello<span class="ax">Body</span></a>
-    <nav class="nav-mid">
-      <a href="#who">Who</a>
-      <a href="#why">Turning Point</a>
-      <a href="#how">How I Work</a>
-      <a href="#what">What I Make</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="nav-ig" href="https://www.instagram.com/hellobody_e" target="_blank" rel="noopener" aria-label="인스타그램">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="2" y="2" width="20" height="20" rx="5.5"/>
-        <circle cx="12" cy="12" r="4.2"/>
-        <circle cx="17.8" cy="6.2" r="1.1" fill="currentColor" stroke="none"/>
+<nav class="nav" aria-label="주요 메뉴"><div class="in">
+  <a class="logo" href="#top">HELLOBODY</a>
+  <div class="links"><a href="#make">만드는 것</a><a href="#store">스토어</a><a href="#order">연구</a><a href="#why">질문</a><a href="#about">소개</a><a href="#contact">문의</a></div>
+  <div class="lang" aria-label="언어"><span class="on" aria-current="true">KO</span><a href="/en/" lang="en" hreflang="en">EN</a></div>
+</div></nav>
+
+<main id="top">
+  <header class="in hero">
+    <div>
+      <h1><b>내 삶에 맞는</b><br>몸 돌봄</h1>
+      <p class="sub">헬로바디는 각자의 삶 속에서 몸을 돌보는 방법을 연구하고, 쉽고 기본적인 것부터 누구나 쓸 수 있게 만듭니다.</p>
+    </div>
+    <div class="fig" role="img" aria-label="정면으로 선 사람의 윤곽. 몸 가운데를 지나는 빨간 정렬선과 머리·어깨·골반·발의 수평선, 갈비뼈 주변의 호흡 고리, 코어와 허벅지 근육이 표시되어 있다">
+      <svg viewBox="-170 20 780 1080">
+        <defs><linearGradient id="sk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8F0ED"/><stop offset="1" stop-color="#EFDFDA"/></linearGradient></defs>
+        <ellipse cx="222" cy="1062" rx="110" ry="9" fill="#F3ECEA"/>
+        <g transform="scale(.3333)"><path d="M595 3156C593 3155 590 3154 589 3152C586 3150 571 3149 556 3152C553 3152 550 3152 547 3151C545 3150 540 3150 536 3150C521 3149 514 3145 513 3136C513 3123 517 3113 529 3100C533 3095 548 3072 549 3068C550 3066 551 3063 552 3060C552 3058 553 3055 553 3053C553 3052 554 3049 555 3046C557 3042 557 3039 558 3024C558 3014 559 3005 560 3005C566 2997 566 2977 561 2958C559 2951 557 2941 556 2935C554 2929 553 2923 552 2920C552 2918 550 2912 549 2908C548 2903 547 2897 546 2895C545 2890 538 2856 536 2844C535 2838 534 2832 533 2830C533 2827 532 2823 532 2821C532 2819 531 2816 530 2815C530 2813 529 2811 529 2809C529 2806 528 2801 528 2797C527 2793 526 2785 525 2780C524 2775 522 2766 521 2762C519 2747 517 2734 515 2719C514 2711 513 2702 512 2700C511 2698 510 2690 509 2682C509 2675 507 2667 507 2663C506 2659 506 2651 505 2644C505 2637 504 2630 503 2630C503 2629 502 2623 501 2615C501 2608 500 2598 499 2593C491 2529 489 2437 494 2348C495 2332 495 2335 486 2304C483 2293 482 2290 478 2273C476 2266 474 2259 474 2257C473 2256 472 2253 472 2252C472 2251 471 2245 469 2238C467 2227 464 2212 462 2201C461 2194 457 2175 455 2166C453 2159 452 2153 450 2140C449 2136 448 2130 447 2126C447 2123 445 2115 444 2110C444 2106 442 2098 441 2094C441 2089 439 2083 439 2080C438 2077 438 2073 437 2071C437 2069 436 2063 435 2058C435 2053 433 2045 432 2042C432 2038 431 2032 430 2028C429 2020 423 1988 422 1982C421 1980 421 1977 421 1975C421 1973 420 1970 420 1967C419 1965 417 1958 416 1952C416 1945 414 1938 414 1936C414 1934 413 1928 412 1924C411 1919 410 1915 410 1914C410 1914 409 1909 408 1903C407 1897 407 1892 406 1890C406 1889 405 1883 404 1876C402 1855 401 1846 400 1839C399 1835 399 1828 399 1822C399 1817 399 1811 398 1810C393 1796 396 1634 402 1588C403 1584 403 1576 404 1571C405 1566 405 1560 406 1557C407 1554 408 1549 408 1545C408 1541 410 1535 410 1530C411 1526 413 1520 413 1518C414 1509 419 1488 423 1476C424 1469 426 1463 426 1462C426 1461 427 1459 427 1457C428 1455 430 1449 432 1443C434 1437 436 1431 437 1430C437 1428 438 1426 438 1425C438 1424 439 1422 439 1421C440 1419 442 1416 443 1413C443 1410 447 1402 450 1395C453 1389 456 1382 456 1382C456 1381 457 1378 459 1376C460 1374 464 1368 466 1363C468 1358 471 1353 472 1352C473 1350 474 1348 474 1347C474 1347 475 1343 476 1340C484 1322 485 1266 478 1195C475 1168 473 1149 472 1148C472 1147 471 1144 471 1140C470 1137 470 1131 469 1128C469 1126 468 1122 467 1120C467 1118 465 1112 464 1106C461 1090 450 1051 445 1040C444 1038 441 1032 439 1027C437 1022 434 1017 434 1016C433 1015 432 1013 431 1010C422 994 417 995 416 1013C415 1019 415 1026 414 1030C414 1034 412 1044 412 1053C409 1081 405 1115 402 1130C401 1133 400 1138 400 1142C399 1145 399 1150 398 1153C397 1156 397 1162 396 1166C395 1170 395 1174 394 1174C394 1175 393 1178 390 1194C389 1198 388 1202 387 1202C387 1203 386 1205 386 1208C385 1210 384 1216 383 1221C382 1227 381 1234 381 1239C381 1244 380 1251 380 1254C379 1258 378 1264 377 1268C374 1291 373 1302 372 1306C371 1309 371 1315 370 1320C369 1325 368 1331 368 1334C368 1336 367 1342 366 1346C365 1350 364 1355 364 1357C363 1359 363 1363 362 1366C362 1368 360 1377 358 1385C356 1393 354 1402 354 1405C354 1408 353 1412 352 1413C351 1415 351 1418 351 1419C351 1421 351 1424 350 1426C349 1430 347 1440 344 1454C343 1460 340 1473 338 1484C332 1514 331 1517 329 1528C328 1535 326 1542 325 1544C324 1551 319 1574 317 1586C317 1590 316 1596 315 1597C314 1598 314 1602 313 1605C313 1609 310 1620 308 1632C306 1642 303 1656 302 1660C299 1673 300 1679 303 1688C306 1697 309 1707 311 1715C311 1719 313 1724 313 1727C321 1752 321 1772 315 1772C310 1772 309 1772 308 1764C307 1754 303 1748 300 1751C298 1754 298 1756 298 1784C297 1801 297 1817 296 1821C295 1826 295 1829 297 1834C299 1845 301 1854 302 1860C302 1864 303 1868 304 1870C308 1880 307 1887 300 1887C295 1887 295 1886 294 1884C294 1883 292 1880 291 1878C289 1876 288 1872 287 1870C286 1868 285 1865 284 1864C283 1861 283 1859 278 1846C277 1842 275 1838 274 1835C273 1833 272 1830 272 1829C272 1828 271 1824 270 1820C267 1803 264 1775 261 1739C261 1730 262 1658 265 1495C266 1465 267 1415 267 1383C268 1321 268 1319 272 1292C275 1265 279 1245 286 1226C289 1218 289 1218 290 1165C291 1136 291 1109 291 1104C293 1074 295 1049 296 1043C297 1039 297 1030 298 1022C299 1015 300 1005 300 1002C301 998 301 991 302 986C302 982 304 973 304 967C305 961 306 952 307 948C308 944 308 938 309 934C309 931 311 923 311 916C312 910 313 903 314 902C314 901 315 897 315 895C317 887 318 877 319 876C319 874 320 871 321 867C323 855 331 820 336 802C337 798 339 793 339 790C340 788 341 784 342 781C343 778 344 775 344 774C344 774 345 771 345 770C346 768 348 763 350 758C353 747 368 717 374 710C382 698 391 693 418 683C424 681 430 678 431 678C431 677 434 676 437 676C439 675 445 673 450 671C455 669 461 667 463 667C476 663 479 662 484 660C491 657 510 652 526 647C531 646 535 644 536 643C537 643 539 642 540 642C541 642 545 641 548 639C551 638 553 637 554 637C559 637 585 612 589 602C592 596 594 590 594 588C594 587 595 584 596 583C598 579 597 564 595 551C593 540 593 540 585 532C579 525 572 517 567 509C567 508 565 506 564 504C563 502 562 500 562 499C562 498 561 497 560 496C559 495 558 493 558 491C557 489 556 487 555 485C553 482 550 474 547 466C546 463 544 460 544 459C543 459 540 449 538 439C537 437 537 432 536 427C535 417 533 408 531 406C529 405 526 396 522 381C517 367 520 340 527 337C532 334 532 333 533 310C534 288 536 271 538 266C539 265 540 262 541 260C541 258 543 254 545 250C546 247 548 243 548 242C548 242 549 240 550 239C551 238 552 237 553 235C561 224 564 220 565 219C566 219 568 218 569 216C570 214 571 213 571 213C572 213 574 211 578 208C585 202 597 194 602 192C604 191 606 190 607 190C623 178 690 175 719 186C735 192 748 199 759 209C768 217 780 230 782 235C782 236 784 238 785 240C787 242 788 244 788 244C788 245 790 248 791 252C793 256 795 260 795 261C795 262 796 264 796 265C799 270 801 285 802 309C803 335 802 333 809 337C817 341 817 375 810 393C808 400 805 405 804 406C802 407 801 410 800 423C798 440 787 475 781 485C780 486 778 490 776 494C768 510 759 523 747 535C740 543 735 575 739 584C740 585 741 589 742 591C747 615 774 637 808 647C834 654 864 663 870 666C873 667 886 672 895 674C906 678 915 681 916 683C917 683 919 684 920 684C922 684 930 687 942 694C950 698 960 706 963 712C964 714 965 716 966 717C969 722 974 731 976 736C977 739 979 742 979 743C980 744 981 747 982 749C983 751 984 754 984 756C985 757 988 764 990 772C997 793 998 798 1001 808C1002 813 1004 819 1004 820C1005 822 1006 829 1008 835C1009 841 1011 849 1011 852C1012 854 1013 861 1014 866C1015 870 1017 878 1018 882C1018 885 1020 891 1020 895C1021 902 1022 909 1024 918C1025 925 1027 940 1029 954C1030 959 1031 965 1031 968C1031 972 1033 985 1034 998C1036 1012 1038 1027 1038 1032C1042 1069 1046 1137 1046 1182C1046 1208 1046 1217 1047 1220C1051 1230 1056 1248 1058 1257C1059 1261 1060 1267 1060 1270C1066 1301 1068 1323 1068 1386C1069 1472 1071 1565 1073 1608C1073 1621 1074 1660 1074 1694C1073 1757 1073 1763 1069 1794C1068 1798 1068 1803 1068 1805C1067 1812 1062 1834 1061 1836C1060 1837 1059 1840 1059 1842C1058 1843 1057 1848 1055 1852C1053 1856 1051 1863 1049 1868C1047 1873 1045 1877 1044 1878C1044 1879 1043 1880 1042 1882C1041 1887 1041 1888 1035 1888C1030 1888 1028 1881 1031 1872C1032 1869 1033 1863 1034 1858C1035 1849 1036 1845 1039 1835C1040 1829 1040 1827 1039 1818C1038 1811 1038 1795 1037 1780C1037 1751 1036 1748 1031 1754C1029 1756 1028 1759 1027 1761C1026 1768 1026 1768 1021 1768C1016 1768 1016 1768 1016 1764C1016 1756 1019 1737 1021 1729C1023 1722 1025 1714 1027 1704C1028 1701 1029 1697 1030 1695C1036 1684 1037 1675 1032 1656C1030 1647 1028 1635 1027 1630C1027 1628 1026 1624 1025 1622C1025 1621 1023 1615 1023 1610C1022 1605 1020 1599 1020 1597C1020 1595 1017 1585 1016 1574C1014 1564 1011 1552 1011 1548C1007 1529 1006 1525 1004 1520C1004 1516 1002 1509 1001 1504C1001 1500 999 1493 999 1491C998 1489 997 1483 996 1478C995 1474 994 1468 993 1466C993 1463 991 1456 990 1450C986 1429 985 1424 983 1416C982 1411 981 1404 980 1400C979 1396 978 1391 978 1388C977 1386 976 1381 975 1377C975 1373 974 1367 973 1365C970 1351 968 1338 965 1320C965 1314 963 1305 963 1301C962 1297 961 1290 960 1285C959 1280 958 1272 957 1266C957 1259 955 1248 955 1240C954 1231 952 1221 952 1218C951 1214 950 1209 949 1206C949 1204 948 1202 947 1201C946 1200 946 1196 943 1182C942 1179 942 1176 941 1174C940 1170 937 1156 934 1134C933 1126 931 1118 931 1114C929 1103 928 1094 927 1078C925 1062 922 1039 921 1037C921 1036 921 1029 920 1022C918 999 917 995 910 1002C907 1006 902 1013 900 1017C900 1018 899 1021 897 1024C893 1034 889 1043 888 1047C887 1049 886 1052 885 1053C885 1055 884 1058 883 1062C882 1065 881 1068 881 1069C880 1070 879 1073 879 1076C878 1079 877 1081 877 1081C877 1082 876 1084 876 1087C875 1089 874 1093 874 1094C873 1096 871 1102 871 1107C870 1112 868 1118 867 1120C867 1122 866 1125 866 1127C866 1129 865 1136 864 1141C855 1185 849 1313 854 1325C855 1326 856 1330 856 1332C857 1335 858 1339 859 1341C860 1343 861 1346 861 1348C862 1349 863 1352 864 1353C865 1354 866 1355 866 1356C866 1357 867 1359 868 1362C871 1365 875 1375 885 1394C887 1398 889 1404 891 1408C892 1411 894 1416 895 1418C895 1419 896 1422 897 1424C897 1426 898 1429 899 1431C900 1433 902 1439 903 1444C905 1450 907 1455 907 1456C908 1458 909 1463 914 1479C917 1490 920 1505 922 1520C923 1524 925 1531 925 1534C926 1536 927 1543 928 1548C928 1553 929 1560 930 1564C931 1569 932 1575 934 1595C935 1600 935 1605 935 1608C935 1611 935 1615 936 1617C944 1653 941 1799 930 1882C927 1903 926 1913 925 1916C924 1919 921 1938 919 1949C919 1953 918 1958 917 1961C916 1964 915 1970 915 1974C914 1979 912 1987 911 1993C909 2004 906 2020 905 2028C905 2031 903 2038 903 2042C902 2047 900 2056 899 2062C898 2069 897 2075 897 2076C896 2077 896 2082 895 2086C893 2097 889 2120 887 2128C887 2131 885 2139 885 2144C884 2149 883 2154 882 2154C882 2155 881 2158 881 2161C880 2165 880 2170 879 2173C879 2176 878 2180 877 2182C877 2183 875 2189 875 2194C874 2199 872 2205 872 2206C872 2207 870 2213 870 2218C869 2224 867 2230 867 2232C866 2234 865 2239 864 2244C859 2269 857 2277 855 2282C850 2302 848 2311 846 2313C846 2315 845 2317 845 2317C845 2318 844 2322 843 2325C841 2333 840 2344 842 2371C847 2425 843 2540 834 2614C833 2623 831 2635 831 2641C830 2647 830 2654 829 2656C828 2662 826 2678 823 2698C823 2704 822 2712 821 2716C820 2719 820 2724 819 2728C819 2732 817 2741 815 2750C814 2758 813 2766 812 2768C812 2770 812 2774 811 2776C811 2779 810 2785 809 2790C808 2794 807 2801 806 2804C806 2808 804 2816 804 2820C803 2825 801 2833 800 2836C800 2840 798 2846 798 2850C798 2853 796 2859 796 2862C795 2866 793 2875 791 2882C789 2896 787 2905 783 2924C781 2930 779 2937 779 2940C778 2943 777 2948 776 2952C771 2970 770 2975 770 2983C770 2987 770 2992 771 2993C775 3001 777 3012 778 3026C778 3037 778 3041 780 3048C782 3053 784 3059 785 3063C787 3072 794 3085 800 3091C801 3093 802 3094 802 3094C802 3095 808 3102 812 3106C823 3118 826 3142 816 3145C813 3146 810 3148 809 3149C807 3150 805 3150 799 3150C794 3149 790 3150 788 3151C784 3152 779 3152 775 3151C769 3148 749 3150 746 3153C731 3166 703 3151 697 3126C696 3120 696 3090 698 3086C700 3081 699 3038 698 3031C696 3023 696 3010 697 3005C698 3002 699 2999 700 2997C700 2995 701 2993 702 2992C702 2991 703 2990 703 2989C703 2989 704 2986 705 2983C713 2968 713 2961 706 2874C705 2867 704 2853 703 2842C703 2831 702 2818 701 2813C701 2808 699 2795 699 2784C698 2773 694 2734 691 2696C688 2659 685 2623 685 2616C684 2610 684 2598 683 2590C679 2542 682 2488 692 2430C694 2422 695 2412 696 2407C697 2402 698 2395 698 2391C699 2382 699 2349 697 2342C696 2340 695 2332 695 2326C695 2319 693 2306 693 2296C689 2256 688 2199 689 2126C691 2057 688 1960 684 1902C684 1895 683 1878 682 1865C682 1852 681 1839 680 1836C679 1834 679 1827 679 1822C679 1816 679 1807 678 1801C677 1796 676 1782 676 1770C675 1759 674 1743 673 1736C671 1706 664 1707 662 1737C662 1747 660 1768 659 1784C657 1801 656 1818 656 1823C656 1828 656 1835 655 1840C653 1860 648 1967 646 2033C645 2067 645 2092 646 2141C647 2206 646 2272 643 2286C642 2289 642 2297 642 2304C641 2311 640 2322 640 2329C635 2369 636 2397 643 2432C644 2435 644 2441 645 2445C645 2449 647 2456 647 2460C648 2464 649 2472 650 2478C651 2485 652 2496 652 2505C654 2525 654 2564 652 2587C652 2597 651 2612 650 2620C649 2629 648 2640 648 2645C647 2650 646 2661 646 2669C645 2677 644 2689 644 2696C643 2713 638 2763 637 2776C636 2785 635 2792 633 2826C633 2834 632 2845 631 2851C630 2867 624 2937 623 2951C623 2965 628 2985 634 2993C638 2998 640 3018 637 3034C636 3043 636 3082 637 3086C638 3087 638 3096 638 3110C638 3131 638 3131 631 3140C619 3156 610 3160 595 3156Z" fill="url(#sk)" fill-rule="evenodd"/><path d="M591 3166C584 3163 566 3162 558 3164C554 3165 552 3165 549 3164C546 3163 540 3163 535 3162C529 3162 524 3161 523 3160C521 3159 518 3158 515 3157C500 3153 496 3135 507 3114C512 3104 514 3101 522 3092C525 3088 533 3076 536 3070C538 3067 540 3061 541 3058C541 3054 543 3048 543 3045C544 3042 545 3036 545 3029C545 3016 548 3000 551 2997C555 2993 553 2967 545 2945C545 2942 544 2939 544 2937C544 2936 543 2932 543 2930C540 2921 535 2898 535 2896C535 2895 535 2893 534 2892C533 2891 532 2887 532 2885C530 2872 529 2866 528 2864C527 2862 525 2854 524 2844C524 2841 522 2834 521 2828C520 2821 518 2814 518 2811C517 2808 516 2803 515 2799C515 2795 514 2791 514 2790C514 2788 514 2785 513 2782C512 2777 509 2761 508 2752C507 2748 506 2740 505 2733C503 2721 502 2714 500 2698C499 2694 498 2688 498 2684C497 2681 496 2673 496 2667C495 2661 494 2652 493 2648C493 2643 492 2635 491 2629C490 2623 489 2616 489 2612C488 2607 487 2597 485 2570C484 2564 484 2555 483 2550C483 2546 482 2535 482 2526C481 2517 481 2505 480 2500C478 2484 479 2394 480 2374C483 2346 483 2332 479 2323C478 2319 477 2314 476 2312C476 2310 474 2305 473 2302C472 2298 471 2292 470 2289C470 2286 467 2277 465 2270C463 2263 461 2254 461 2251C460 2248 459 2243 458 2241C457 2236 451 2206 449 2196C449 2194 448 2189 447 2187C444 2176 444 2173 443 2170C441 2157 440 2152 439 2149C439 2148 438 2144 438 2142C438 2140 437 2135 436 2130C436 2126 435 2120 434 2118C434 2115 431 2103 429 2090C427 2078 425 2066 424 2064C424 2061 423 2054 421 2048C420 2041 419 2033 418 2029C418 2025 417 2020 417 2019C416 2018 415 2014 415 2010C415 2007 414 2002 413 2000C412 1991 408 1972 407 1964C406 1959 405 1954 405 1952C404 1951 404 1947 403 1943C402 1939 402 1934 401 1931C400 1928 400 1923 399 1920C399 1916 397 1909 396 1904C394 1892 390 1860 389 1847C388 1841 388 1834 387 1832C387 1829 386 1821 386 1814C385 1806 385 1795 384 1788C382 1771 382 1675 384 1652C387 1603 390 1579 396 1546C398 1536 400 1524 400 1521C400 1518 401 1514 402 1513C402 1511 403 1509 403 1507C403 1505 404 1501 405 1498C408 1486 409 1481 410 1477C411 1475 412 1470 412 1468C413 1465 413 1462 414 1460C415 1457 421 1441 421 1437C422 1435 423 1434 423 1433C424 1433 424 1432 424 1431C424 1430 425 1426 427 1423C429 1419 430 1415 430 1414C430 1413 431 1411 437 1397C439 1393 442 1387 443 1383C445 1379 447 1375 448 1374C461 1349 466 1339 466 1334C467 1332 468 1330 468 1329C470 1327 470 1236 468 1220C467 1213 466 1196 464 1183C463 1170 461 1155 461 1150C458 1137 455 1118 455 1117C454 1117 452 1108 450 1098C445 1076 442 1066 441 1064C440 1064 439 1061 439 1058C438 1056 437 1052 436 1051C436 1049 435 1046 434 1044C433 1036 427 1031 426 1036C425 1037 425 1042 425 1046C424 1049 423 1056 423 1060C422 1063 422 1071 421 1077C420 1087 419 1099 416 1116C416 1119 415 1126 414 1130C413 1135 412 1144 411 1149C410 1154 408 1161 408 1164C408 1167 406 1173 405 1176C405 1180 403 1186 402 1190C402 1193 399 1202 397 1210C395 1220 394 1228 393 1236C393 1243 391 1255 390 1263C389 1271 387 1283 386 1289C386 1296 385 1302 384 1302C384 1303 383 1311 382 1320C381 1330 380 1338 379 1338C379 1339 378 1343 377 1347C375 1361 371 1384 368 1393C368 1396 367 1400 367 1401C367 1402 366 1406 366 1408C365 1411 364 1416 363 1420C362 1424 361 1429 361 1432C354 1460 351 1477 351 1481C351 1483 350 1486 350 1488C349 1489 347 1496 346 1502C345 1509 343 1518 342 1522C342 1525 340 1531 340 1534C340 1536 338 1542 338 1546C337 1551 335 1558 334 1562C334 1566 332 1572 331 1575C330 1579 329 1584 329 1587C328 1590 326 1602 324 1614C321 1625 319 1637 318 1640C318 1644 316 1649 316 1653C311 1671 311 1678 316 1694C320 1703 322 1714 330 1748C331 1752 332 1758 334 1772C334 1776 335 1781 336 1785C337 1793 338 1823 337 1828C334 1839 322 1839 315 1826C309 1815 304 1821 308 1833C310 1836 311 1840 314 1862C315 1870 320 1885 321 1885C321 1885 322 1886 323 1888C323 1890 324 1895 326 1900C332 1922 327 1937 315 1933C310 1932 293 1912 293 1907C293 1907 290 1901 287 1894C277 1876 275 1872 269 1855C262 1835 260 1829 259 1825C255 1799 254 1793 251 1767C249 1746 248 1696 250 1658C251 1646 251 1599 252 1554C254 1400 255 1335 257 1317C258 1295 260 1279 262 1277C262 1276 263 1273 263 1270C264 1259 272 1231 275 1224C277 1220 277 1215 277 1171C278 1144 279 1116 279 1108C280 1100 281 1087 281 1078C282 1061 283 1050 286 1020C287 1010 289 998 289 994C290 986 294 955 296 939C297 935 298 929 298 924C299 919 301 910 302 904C305 885 310 857 312 852C313 850 314 845 315 840C315 836 317 831 317 828C318 826 319 822 319 820C320 818 321 814 321 812C322 809 323 807 323 806C323 804 324 801 324 799C325 797 327 790 329 784C336 761 347 733 351 727C352 726 353 724 353 722C357 714 365 703 372 695C376 692 384 685 384 685C385 685 400 678 407 674C409 674 411 673 412 673C412 673 416 672 420 670C430 666 438 663 443 662C445 661 449 659 451 659C453 658 459 656 464 655C469 653 474 652 474 651C475 651 477 650 479 649C481 649 484 648 486 647C488 646 491 645 493 645C494 645 497 644 500 643C502 642 506 641 508 640C511 640 513 639 514 639C514 639 521 636 530 634C548 628 557 623 567 614C586 597 591 554 575 537C572 534 569 530 568 528C567 527 565 524 564 523C560 519 544 490 538 476C530 457 526 443 523 420C521 412 520 408 515 400C509 387 506 348 511 339C512 336 513 334 513 334C513 333 515 331 516 329C520 325 521 323 521 307C521 293 524 271 526 269C526 268 527 266 527 265C527 263 529 259 532 251C533 249 534 247 534 247C534 246 544 230 548 223C550 220 556 213 561 208C571 199 571 199 576 195C578 194 580 192 580 192C580 191 585 189 592 184C621 168 671 162 706 171C711 172 717 173 719 174C722 174 725 175 726 176C727 177 728 178 729 178C740 178 777 207 790 226C800 242 798 239 806 259C808 264 810 268 810 270C812 274 813 288 814 306C815 326 815 327 820 332C829 342 830 371 822 392C822 394 821 397 821 398C821 399 820 401 819 402C816 406 813 414 812 421C812 425 811 430 810 434C809 438 808 443 808 446C807 448 805 453 805 456C804 458 802 464 800 468C799 471 797 476 797 478C796 479 795 481 795 482C794 483 791 488 788 494C786 500 782 506 781 508C779 511 778 513 778 514C778 514 777 515 776 516C775 517 774 519 772 521C771 524 769 526 768 528C752 545 752 545 751 567C751 585 754 597 762 606C764 608 765 611 766 612C767 614 781 625 783 625C783 625 786 626 790 628C793 630 797 631 799 632C800 632 803 633 805 633C811 636 824 640 828 641C831 641 840 644 872 655C879 657 884 659 885 660C886 660 888 661 890 661C891 661 895 662 898 663C901 665 904 666 905 666C906 666 909 667 911 668C914 669 920 671 924 673C929 676 934 678 936 678C937 679 940 680 942 681C944 682 949 685 953 687C957 690 960 692 961 693C966 695 986 729 990 740C991 742 992 745 993 748C994 750 995 752 995 753C995 753 996 756 997 759C999 762 1000 765 1000 766C1000 768 1001 770 1001 771C1002 772 1004 778 1006 784C1008 790 1009 796 1010 798C1011 799 1012 803 1012 806C1013 809 1014 812 1014 813C1015 814 1016 816 1016 819C1016 822 1018 828 1019 832C1020 836 1021 842 1022 845C1022 849 1023 852 1023 853C1024 855 1029 876 1030 885C1032 898 1033 904 1034 905C1034 906 1035 909 1035 912C1036 916 1037 922 1037 926C1038 929 1039 935 1039 938C1039 942 1040 948 1041 952C1041 955 1042 963 1043 968C1044 981 1046 993 1047 1000C1048 1003 1048 1012 1049 1020C1050 1028 1050 1036 1051 1038C1052 1040 1052 1046 1054 1076C1054 1083 1055 1097 1056 1106C1057 1115 1057 1145 1058 1172C1058 1205 1059 1221 1060 1222C1061 1224 1066 1241 1068 1252C1069 1256 1071 1263 1072 1268C1074 1275 1075 1282 1078 1308C1079 1316 1082 1427 1083 1513C1087 1770 1087 1770 1079 1811C1074 1835 1073 1839 1067 1854C1065 1858 1062 1866 1060 1871C1058 1876 1055 1882 1054 1883C1054 1884 1050 1891 1047 1898C1033 1925 1024 1935 1015 1934C1008 1932 1005 1920 1008 1905C1011 1892 1014 1885 1015 1884C1015 1883 1016 1881 1016 1878C1017 1876 1018 1873 1019 1872C1020 1871 1021 1867 1021 1863C1022 1859 1023 1854 1023 1851C1024 1841 1025 1838 1027 1832C1030 1820 1025 1815 1020 1826C1015 1837 1003 1839 999 1830C998 1827 998 1797 999 1785C1003 1757 1008 1730 1011 1725C1011 1723 1012 1721 1012 1719C1012 1717 1015 1707 1019 1692C1024 1676 1024 1675 1022 1665C1021 1660 1020 1654 1020 1652C1020 1651 1019 1648 1018 1647C1018 1646 1017 1643 1017 1642C1017 1639 1016 1635 1010 1606C1008 1598 1006 1589 1006 1586C1005 1584 1004 1578 1004 1574C1003 1571 1002 1565 1001 1562C1000 1559 998 1546 995 1534C993 1522 990 1509 990 1506C990 1504 989 1500 988 1497C988 1495 987 1491 986 1489C985 1487 985 1484 985 1483C985 1480 983 1471 980 1462C980 1459 979 1454 979 1452C978 1450 977 1445 977 1441C976 1437 974 1430 973 1424C972 1417 970 1411 970 1410C969 1408 968 1403 967 1398C967 1393 965 1386 965 1382C964 1379 963 1373 962 1370C961 1366 960 1362 960 1360C958 1352 955 1331 952 1313C952 1307 950 1297 949 1290C946 1269 942 1241 942 1230C941 1223 938 1210 934 1196C934 1195 933 1192 932 1190C932 1185 930 1177 928 1170C928 1168 927 1163 926 1159C925 1155 924 1148 923 1144C923 1141 921 1128 920 1118C918 1106 916 1095 916 1092C915 1089 915 1082 914 1076C913 1070 912 1059 911 1052C911 1045 910 1037 910 1036C910 1035 909 1034 908 1034C906 1034 901 1040 901 1042C901 1043 900 1047 899 1050C892 1067 880 1114 878 1132C877 1136 876 1141 876 1143C875 1145 875 1151 874 1156C873 1162 872 1168 872 1169C871 1171 871 1175 871 1179C871 1183 870 1188 870 1190C867 1204 865 1258 865 1295C866 1328 869 1345 877 1355C878 1356 880 1358 881 1360C882 1363 884 1367 886 1370C894 1387 903 1407 909 1426C910 1429 912 1433 913 1435C914 1437 915 1440 915 1440C915 1441 916 1445 917 1449C919 1453 920 1458 921 1460C921 1463 923 1468 924 1472C925 1476 926 1481 926 1482C926 1482 927 1485 927 1486C929 1490 931 1497 932 1507C933 1511 935 1520 936 1527C938 1534 939 1544 940 1550C941 1556 942 1563 943 1566C944 1574 950 1627 951 1646C953 1674 953 1771 951 1791C950 1795 950 1806 949 1815C948 1837 943 1880 941 1891C940 1893 940 1899 939 1903C939 1906 937 1916 936 1923C934 1930 932 1941 931 1946C931 1950 930 1957 929 1960C928 1962 927 1970 926 1976C925 1983 924 1991 923 1994C923 1996 922 2002 921 2006C920 2011 919 2017 918 2020C918 2023 917 2030 916 2034C915 2039 914 2046 913 2050C913 2054 912 2060 911 2064C910 2067 909 2076 908 2083C906 2090 904 2101 904 2106C903 2110 901 2117 901 2120C900 2122 899 2128 898 2132C895 2152 892 2168 891 2172C890 2174 889 2179 889 2182C888 2187 888 2191 883 2210C882 2214 881 2220 881 2223C881 2226 880 2229 879 2229C879 2230 878 2232 878 2234C878 2238 877 2244 873 2256C873 2259 872 2264 871 2266C866 2288 864 2293 863 2296C863 2297 862 2299 862 2301C862 2303 861 2306 861 2307C860 2309 859 2311 859 2314C858 2316 857 2320 856 2322C853 2329 853 2352 855 2376C857 2394 857 2478 855 2502C854 2511 853 2526 853 2534C851 2562 849 2591 847 2604C846 2607 846 2613 846 2616C846 2618 845 2624 845 2628C844 2631 843 2639 842 2645C841 2658 839 2674 834 2708C833 2716 831 2725 831 2729C830 2738 828 2750 827 2756C826 2762 824 2769 823 2778C823 2781 821 2790 820 2798C817 2812 816 2818 814 2830C814 2834 812 2840 812 2844C811 2847 809 2854 809 2858C808 2861 807 2867 806 2869C806 2871 804 2879 803 2885C800 2901 797 2915 796 2918C795 2919 794 2925 792 2931C791 2937 789 2946 788 2950C784 2967 783 2972 783 2983C783 2993 783 2995 784 2997C787 3000 789 3010 790 3028C791 3041 791 3045 793 3049C794 3051 795 3055 795 3057C795 3061 801 3075 804 3077C804 3078 805 3079 805 3080C805 3080 807 3083 809 3085C811 3088 814 3092 816 3095C818 3097 821 3101 823 3103C825 3105 826 3108 826 3108C826 3109 827 3110 827 3111C831 3115 836 3131 835 3138C833 3149 829 3155 820 3157C818 3157 816 3158 815 3159C811 3162 800 3163 774 3163C750 3163 749 3164 745 3166C734 3172 716 3169 707 3160C705 3158 703 3156 702 3156C701 3155 699 3154 699 3152C699 3151 697 3149 696 3147C684 3135 682 3124 686 3090C687 3069 687 3050 685 3033C683 3012 684 3003 693 2984C700 2968 701 2951 697 2904C696 2894 694 2880 694 2873C693 2866 692 2855 692 2850C691 2844 691 2833 690 2825C689 2817 689 2806 688 2800C686 2780 684 2751 683 2742C683 2738 681 2724 681 2712C680 2701 679 2687 678 2682C677 2668 673 2624 671 2600C670 2573 669 2570 668 2570C666 2570 665 2573 664 2592C663 2600 663 2614 662 2621C661 2628 661 2638 660 2642C660 2647 659 2658 658 2666C658 2675 657 2689 656 2698C655 2707 654 2720 654 2728C652 2741 650 2760 647 2798C646 2820 645 2835 643 2852C642 2858 641 2868 641 2876C641 2883 639 2896 639 2905C638 2914 637 2932 636 2945C636 2970 636 2969 642 2984C644 2989 646 2993 646 2994C646 2995 646 2996 647 2997C651 3000 652 3019 649 3032C648 3042 648 3079 650 3092C654 3115 651 3131 642 3145C638 3150 625 3163 624 3163C623 3163 622 3164 621 3165C618 3169 598 3169 591 3166ZM611 3151C617 3150 619 3148 627 3136C635 3126 637 3105 633 3090C631 3083 632 3031 634 3024C636 3019 633 3000 630 2997C628 2995 621 2977 620 2971C618 2963 621 2915 627 2847C628 2841 629 2830 629 2822C631 2788 632 2781 633 2772C635 2759 639 2707 640 2697C640 2682 642 2659 644 2646C644 2638 645 2625 646 2616C647 2608 648 2593 648 2583C650 2560 650 2529 648 2509C648 2500 647 2489 646 2482C645 2476 644 2468 643 2464C643 2460 641 2453 641 2449C641 2445 640 2439 639 2437C638 2430 635 2413 634 2398C631 2375 632 2360 636 2326C636 2318 638 2305 638 2297C639 2289 639 2281 639 2279C642 2264 643 2200 642 2141C641 2093 641 2069 642 2031C644 1964 649 1857 651 1836C652 1831 652 1824 652 1820C652 1815 653 1795 655 1773C657 1752 658 1730 659 1725C659 1713 662 1709 668 1709C674 1709 676 1714 677 1732C678 1739 679 1755 680 1766C680 1778 681 1792 682 1797C683 1803 683 1812 683 1818C683 1824 683 1830 684 1832C685 1833 686 1846 686 1860C687 1874 687 1891 688 1898C688 1905 689 1914 690 1919C692 1956 694 2027 693 2102C693 2201 693 2208 694 2244C695 2279 699 2325 701 2338C703 2346 703 2386 702 2395C702 2399 701 2406 700 2411C699 2416 698 2426 696 2434C686 2491 683 2541 687 2586C688 2594 688 2606 689 2612C689 2619 692 2655 695 2692C698 2730 702 2769 703 2780C703 2791 705 2804 705 2809C706 2814 707 2827 707 2838C708 2849 709 2863 710 2870C711 2877 712 2891 713 2900C717 2956 717 2973 709 2987C708 2990 707 2993 707 2993C707 2994 706 2995 706 2996C705 2997 704 2999 704 3001C703 3003 702 3006 701 3009C700 3014 700 3019 702 3027C703 3033 704 3085 702 3089C700 3094 700 3116 701 3122C706 3144 728 3159 740 3150C741 3149 744 3147 745 3147C749 3145 774 3145 778 3146C780 3147 782 3147 787 3146C792 3144 793 3144 798 3145C802 3146 803 3146 805 3145C806 3144 809 3142 812 3141C821 3138 819 3122 808 3110C804 3106 798 3099 798 3098C798 3098 797 3097 796 3095C790 3089 783 3076 781 3067C780 3063 778 3057 776 3052C774 3045 774 3041 773 3030C773 3016 771 3005 767 2997C766 2996 766 2990 766 2983C766 2970 766 2968 772 2948C773 2944 774 2939 775 2936C775 2933 777 2926 779 2920C783 2901 785 2892 787 2878C789 2871 791 2862 792 2858C792 2855 794 2849 794 2846C794 2842 796 2836 796 2832C797 2829 799 2821 800 2816C800 2812 802 2804 802 2800C803 2797 804 2790 805 2786C806 2781 807 2775 807 2772C808 2770 808 2766 808 2764C809 2762 810 2754 811 2746C813 2737 815 2728 815 2724C816 2720 816 2715 817 2712C818 2708 819 2700 819 2694C822 2674 824 2658 825 2652C826 2650 826 2643 827 2637C827 2631 829 2619 830 2610C838 2541 843 2425 839 2382C837 2353 836 2331 838 2326C838 2323 840 2318 840 2315C841 2313 842 2309 843 2308C844 2307 846 2297 851 2278C853 2273 855 2265 860 2240C861 2235 862 2230 863 2228C863 2226 865 2220 866 2214C866 2209 868 2203 868 2202C868 2201 870 2195 871 2190C871 2185 873 2179 873 2178C874 2176 875 2172 875 2169C876 2166 876 2161 877 2157C877 2154 878 2151 878 2150C879 2150 880 2145 881 2140C881 2135 883 2127 883 2124C885 2116 889 2093 891 2082C892 2078 892 2073 893 2072C893 2071 894 2065 895 2058C896 2052 898 2043 899 2038C899 2034 901 2027 901 2024C902 2016 905 2000 907 1989C908 1983 910 1975 911 1970C911 1966 912 1960 913 1957C914 1954 915 1949 915 1945C917 1934 920 1915 921 1912C923 1904 930 1845 933 1816C935 1779 936 1762 936 1722C936 1683 934 1630 932 1621C931 1619 931 1615 931 1612C931 1609 931 1604 930 1599C928 1579 927 1573 926 1568C925 1564 924 1557 924 1552C923 1547 922 1540 921 1538C921 1535 919 1528 918 1524C916 1509 913 1494 910 1483C905 1467 904 1462 903 1460C903 1459 901 1454 899 1448C898 1443 896 1437 895 1435C894 1433 893 1430 893 1428C892 1426 891 1423 891 1422C890 1420 888 1415 887 1412C885 1408 883 1402 881 1398C871 1379 867 1369 864 1366C863 1363 862 1361 862 1360C862 1359 861 1358 860 1357C859 1356 858 1353 857 1352C857 1350 856 1347 855 1345C854 1343 853 1339 852 1336C852 1334 851 1330 850 1328C844 1317 851 1182 860 1137C861 1132 862 1125 862 1123C862 1121 863 1118 863 1116C864 1114 866 1108 867 1103C867 1098 869 1092 870 1090C870 1089 871 1085 872 1083C872 1080 873 1078 873 1077C873 1077 874 1075 875 1072C875 1069 876 1066 877 1065C877 1064 878 1061 879 1058C880 1054 881 1051 881 1049C882 1048 883 1045 884 1043C885 1039 889 1030 893 1020C895 1017 896 1014 896 1013C900 1004 910 993 914 993C921 993 923 997 924 1018C925 1025 925 1032 925 1033C926 1035 929 1058 931 1074C932 1090 933 1099 935 1110C935 1114 937 1122 938 1130C941 1152 944 1166 945 1170C946 1172 946 1175 947 1178C950 1192 950 1196 951 1197C952 1198 953 1200 953 1202C954 1205 955 1210 956 1214C956 1217 958 1227 959 1236C959 1244 961 1255 961 1262C962 1268 963 1276 964 1281C965 1286 966 1293 967 1297C967 1301 969 1310 969 1316C972 1334 974 1347 977 1361C978 1363 979 1369 979 1373C980 1377 981 1382 982 1384C982 1387 983 1392 984 1396C985 1400 986 1407 987 1412C989 1420 990 1425 994 1446C995 1452 997 1459 997 1462C998 1464 999 1470 1000 1474C1001 1479 1002 1485 1003 1487C1003 1489 1005 1496 1005 1500C1006 1505 1008 1512 1008 1516C1010 1521 1011 1525 1015 1544C1015 1548 1018 1560 1020 1570C1021 1581 1024 1591 1024 1593C1024 1595 1026 1601 1027 1606C1027 1611 1029 1617 1029 1618C1030 1620 1031 1624 1031 1626C1032 1631 1034 1643 1036 1652C1041 1674 1041 1686 1034 1699C1033 1701 1032 1705 1031 1708C1029 1716 1027 1725 1025 1735C1021 1749 1020 1756 1022 1756C1023 1756 1024 1756 1024 1755C1024 1753 1031 1745 1033 1745C1039 1745 1041 1750 1041 1768C1041 1777 1041 1791 1042 1798C1044 1828 1044 1832 1043 1839C1040 1849 1039 1853 1038 1862C1037 1867 1036 1873 1035 1875C1034 1880 1034 1883 1036 1883C1037 1883 1037 1882 1038 1878C1039 1876 1040 1875 1040 1874C1041 1873 1043 1869 1045 1864C1047 1859 1049 1852 1051 1848C1053 1844 1054 1839 1055 1838C1055 1836 1056 1833 1057 1832C1058 1830 1063 1808 1064 1801C1064 1799 1064 1794 1065 1790C1069 1758 1069 1753 1070 1692C1070 1660 1069 1624 1069 1612C1067 1576 1065 1477 1064 1390C1064 1327 1062 1305 1056 1274C1056 1271 1055 1265 1054 1261C1052 1252 1047 1234 1043 1224C1042 1221 1042 1212 1042 1186C1042 1153 1041 1130 1039 1096C1038 1088 1038 1077 1038 1073C1037 1065 1036 1050 1034 1036C1034 1031 1032 1016 1030 1002C1029 989 1027 976 1027 972C1027 969 1026 963 1025 958C1023 944 1021 929 1020 922C1018 913 1017 906 1016 899C1016 895 1014 889 1014 886C1013 882 1011 874 1010 870C1009 865 1008 858 1007 856C1007 853 1005 845 1004 839C1002 833 1001 826 1000 824C1000 823 998 817 997 812C994 802 993 797 986 776C984 768 981 761 980 760C980 758 979 755 978 753C977 751 976 748 975 747C975 746 973 743 972 740C970 735 965 726 962 721C961 720 960 718 959 716C956 710 946 702 938 698C926 691 918 688 916 688C915 688 913 687 912 687C911 685 902 682 891 678C882 676 869 671 866 670C860 667 830 658 804 651C770 641 744 619 738 595C737 593 736 589 735 587C730 577 736 539 743 531C755 519 764 506 772 490C774 486 776 482 777 481C783 471 794 436 796 419C797 406 798 403 800 402C801 401 804 396 806 389C813 372 812 345 805 341C798 337 799 339 798 313C797 289 795 274 792 269C792 268 791 266 791 265C791 264 789 260 787 256C786 252 784 249 784 248C784 248 783 246 781 244C780 242 778 240 778 239C773 227 748 205 728 195C697 181 648 179 617 191C614 192 611 194 611 194C610 194 608 195 606 196C601 198 589 206 582 212C578 215 576 217 575 217C575 217 574 218 573 220C572 222 570 223 569 223C568 224 565 228 557 239C556 241 555 242 554 243C553 244 552 246 552 246C552 247 550 251 549 254C547 258 545 262 545 264C544 266 543 269 542 270C540 275 538 292 537 314C536 337 536 338 531 341C524 344 521 364 526 377C530 392 533 401 535 402C537 404 539 413 540 423C541 428 541 433 542 435C544 445 547 455 548 455C548 456 550 459 551 462C554 470 557 478 559 481C560 483 561 485 562 487C562 489 563 491 564 492C565 493 566 494 566 495C566 496 567 498 568 500C569 502 571 504 571 505C576 513 583 521 589 528C597 536 597 536 599 547C601 561 602 583 600 587C599 588 598 591 598 592C598 594 596 600 593 606C589 616 563 641 558 641C557 641 555 642 552 643C549 645 545 646 544 646C543 646 541 647 540 647C539 648 535 650 530 651C514 656 495 661 488 664C483 666 480 667 467 671C465 671 459 673 454 675C449 677 443 679 441 680C438 680 435 681 435 682C434 682 428 685 422 687C395 697 386 702 378 714C372 721 357 751 354 762C352 767 350 772 349 774C349 775 348 778 348 778C348 779 347 782 346 785C345 788 344 792 343 794C343 797 341 802 340 806C335 824 327 859 325 871C324 875 323 878 323 880C322 881 321 891 319 899C319 901 318 905 318 906C317 907 316 914 315 920C315 927 313 935 313 938C312 942 312 948 311 952C310 956 309 965 308 971C308 977 306 986 306 990C305 995 305 1002 304 1006C304 1009 303 1019 302 1026C301 1034 301 1043 300 1047C299 1053 297 1078 295 1108C295 1113 295 1140 294 1169C293 1222 293 1222 290 1230C282 1253 277 1278 273 1316C272 1322 272 1354 271 1388C270 1421 270 1469 269 1493C269 1517 268 1558 268 1582C267 1607 267 1649 266 1675C265 1721 265 1732 267 1760C268 1776 272 1806 274 1816C275 1820 276 1824 276 1825C276 1826 277 1829 278 1831C279 1834 281 1838 282 1842C287 1855 287 1857 288 1860C289 1861 290 1864 291 1866C292 1868 293 1872 295 1874C296 1876 298 1879 298 1880C298 1881 299 1883 300 1883C302 1883 302 1880 300 1874C299 1872 298 1868 298 1864C297 1858 295 1849 292 1837C291 1830 291 1828 292 1818C293 1812 293 1795 294 1779C294 1750 294 1750 297 1747C301 1742 307 1743 310 1750C310 1752 312 1753 313 1753C314 1753 314 1748 310 1735C309 1730 307 1723 307 1719C305 1711 302 1701 299 1692C295 1683 295 1670 298 1656C299 1652 302 1638 304 1628C306 1616 309 1605 309 1601C310 1598 310 1594 311 1593C312 1592 313 1586 313 1582C315 1570 320 1547 321 1540C322 1538 324 1531 325 1524C327 1513 328 1510 334 1480C336 1469 339 1456 340 1450C343 1436 345 1426 346 1422C347 1420 347 1417 347 1415C347 1414 347 1411 348 1409C349 1408 350 1404 350 1401C350 1398 352 1389 354 1381C356 1373 358 1364 358 1362C359 1359 359 1355 360 1353C360 1351 361 1346 362 1342C363 1338 364 1332 364 1330C364 1327 365 1320 366 1316C367 1311 368 1305 368 1302C368 1300 369 1296 369 1292C370 1287 372 1275 375 1252C376 1248 376 1240 377 1233C378 1226 379 1217 380 1213C381 1208 382 1203 382 1202C382 1201 382 1199 383 1198C384 1198 385 1194 386 1190C389 1174 390 1171 390 1170C391 1170 391 1166 392 1162C393 1158 393 1152 394 1149C395 1146 395 1141 396 1138C396 1134 397 1129 398 1126C401 1111 405 1077 408 1049C408 1040 410 1030 410 1026C411 1022 411 1015 412 1009C413 989 425 987 435 1006C436 1008 437 1011 438 1012C438 1013 441 1018 443 1023C445 1028 448 1034 449 1036C454 1047 465 1086 468 1102C469 1108 471 1114 471 1116C472 1118 473 1122 473 1124C474 1127 474 1133 475 1136C475 1140 476 1143 476 1144C477 1144 478 1151 479 1158C489 1244 489 1323 480 1344C479 1347 478 1351 478 1351C478 1352 477 1354 476 1356C475 1357 472 1362 470 1367C468 1372 464 1378 463 1380C461 1382 460 1385 460 1386C460 1386 457 1393 454 1399C451 1406 447 1414 447 1417C446 1420 444 1423 443 1425C443 1426 442 1428 442 1429C442 1430 441 1432 441 1434C440 1435 438 1441 436 1447C434 1453 432 1459 431 1461C431 1463 430 1465 430 1466C430 1467 428 1473 427 1480C423 1492 418 1513 417 1522C417 1524 415 1530 414 1534C414 1539 412 1545 412 1549C412 1553 411 1558 410 1561C409 1564 409 1570 408 1575C407 1580 407 1588 406 1592C400 1638 397 1792 402 1806C403 1807 403 1813 403 1818C403 1824 403 1831 404 1835C405 1842 406 1851 408 1872C409 1879 410 1885 410 1886C411 1888 411 1893 412 1899C413 1905 414 1910 414 1910C414 1911 415 1915 416 1920C417 1924 418 1930 418 1932C418 1934 420 1941 420 1948C421 1954 423 1961 424 1963C424 1966 425 1969 425 1971C425 1973 425 1976 426 1978C427 1984 433 2016 434 2024C435 2028 436 2034 436 2038C437 2041 439 2049 439 2054C440 2059 441 2065 441 2067C442 2069 442 2073 443 2076C443 2079 445 2085 445 2090C446 2094 448 2102 448 2106C449 2111 451 2119 451 2122C452 2126 453 2132 454 2136C456 2149 457 2155 459 2162C461 2171 465 2190 466 2197C468 2208 471 2223 473 2234C475 2241 476 2247 476 2248C476 2249 477 2252 478 2253C478 2255 480 2262 482 2269C486 2286 487 2289 490 2300C500 2333 499 2328 498 2348C494 2431 496 2526 503 2589C504 2594 505 2604 505 2611C506 2619 507 2625 507 2626C508 2626 509 2633 509 2640C510 2647 510 2655 511 2659C511 2663 513 2671 513 2678C514 2686 515 2694 516 2696C517 2698 518 2707 519 2715C521 2730 523 2743 525 2758C526 2762 528 2771 529 2776C530 2781 531 2789 532 2793C532 2797 533 2802 533 2805C533 2807 534 2809 534 2811C535 2812 536 2815 536 2817C536 2819 537 2823 537 2826C538 2828 539 2834 540 2840C542 2852 549 2886 550 2891C551 2893 552 2899 553 2904C554 2908 556 2914 556 2916C557 2919 558 2925 560 2931C561 2937 563 2947 565 2954C571 2974 570 3001 564 3009C563 3009 562 3018 562 3028C561 3043 561 3046 559 3050C558 3053 557 3056 557 3057C557 3059 556 3062 556 3064C555 3067 554 3070 553 3072C552 3076 537 3099 533 3104C520 3118 513 3135 519 3139C526 3144 535 3146 539 3145C542 3144 544 3144 546 3145C551 3147 556 3147 560 3146C563 3145 565 3145 566 3145C568 3146 573 3146 579 3146C589 3146 590 3146 593 3148C598 3153 604 3154 611 3151ZM669 2518C670 2516 671 2505 672 2493C672 2481 674 2468 675 2464C675 2460 676 2453 677 2450C677 2446 678 2442 678 2441C679 2439 680 2432 682 2420C683 2417 684 2410 684 2404C687 2389 687 2372 686 2354C685 2339 685 2335 682 2315C681 2310 681 2303 680 2298C680 2294 679 2281 678 2269C677 2250 677 2236 677 2148C677 2035 676 1988 671 1888C671 1878 670 1868 670 1864C670 1858 668 1855 666 1857C666 1858 665 1870 664 1885C664 1900 663 1916 662 1919C659 1972 659 2007 658 2126C658 2203 658 2254 657 2262C657 2269 656 2276 656 2277C656 2278 656 2285 655 2293C654 2306 653 2321 650 2344C648 2362 649 2398 653 2420C653 2423 654 2428 655 2432C655 2435 656 2440 657 2443C660 2458 665 2500 665 2513C665 2522 668 2526 669 2518Z" fill="#1E1A1A" fill-rule="evenodd"/></g>
+        <g class="a1" stroke="#D2302C" stroke-width="9" fill="none" stroke-linecap="round" opacity=".38"><path d="M178 640 C172 690 174 740 182 790"/><path d="M266 640 C272 690 270 740 262 790"/><path d="M168 432 C162 462 166 494 178 520"/><path d="M276 432 C282 462 278 494 266 520"/><path d="M186 488 Q222 504 258 488"/></g>
+        <g class="a1" fill="none" stroke="#D2302C" stroke-width="2.4"><ellipse cx="222" cy="350" rx="26" ry="19" opacity=".9"/><ellipse cx="222" cy="350" rx="46" ry="34" opacity=".55"/><ellipse cx="222" cy="350" rx="68" ry="50" opacity=".28"/></g>
+        <g class="axis"><line x1="222" y1="30" x2="222" y2="1075" stroke="#D2302C" stroke-width="3" stroke-dasharray="10 8"/></g>
+        <g class="a2" stroke="#D2302C" stroke-width="2.4" opacity=".85"><line x1="100" y1="228" x2="344" y2="228"/><line x1="120" y1="530" x2="324" y2="530"/><line x1="140" y1="1040" x2="304" y2="1040"/></g>
+        <g class="a2" fill="#D2302C" stroke="#fff" stroke-width="4"><circle cx="222" cy="62" r="10"/><circle cx="222" cy="228" r="10"/><circle cx="222" cy="530" r="10"/><circle cx="222" cy="1040" r="10"/></g>
+        <g class="a3" stroke="#1E1A1A" stroke-width="1.6"><line x1="290" y1="345" x2="372" y2="318"/><line x1="100" y1="228" x2="66" y2="188"/><line x1="176" y1="720" x2="60" y2="752"/><line x1="166" y1="480" x2="60" y2="742"/></g>
+        <g class="a3"><text x="384" y="318">호흡</text><text class="tl" x="384" y="352">가장 먼저</text>
+        <text x="-150" y="134">정렬</text><text class="tl" x="-150" y="170">머리 · 어깨 · 골반 · 발</text>
+        <text x="-150" y="760">근육</text><text class="tl" x="-150" y="796">코어 · 허벅지</text></g>
       </svg>
-    </a>
-  </div>
-</header>
-
-<!-- ===== HERO ===== -->
-<section class="hero">
-  <div class="wrap">
-    <div class="eyebrow">HELLOBODY — 유현지</div>
-    <h1>몸을 연구하고,<br><span class="ax">만듭니다.</span></h1>
-    <p class="tagline">30년간 몸을 연구해왔습니다. 그 연구를 <b>사람들이 쓸 수 있는 것</b>으로 만들어냅니다.</p>
-    <div class="hero-meta">
-      <span>MOVEMENT RESEARCHER</span>
-      <span>FOUNDER, HELLOBODY</span>
     </div>
-  </div>
-</section>
+  </header>
 
-<!-- ===== 01 WHO ===== -->
-<section class="alt" id="who">
-  <div class="wrap">
-    <div class="num">01 — WHO</div>
-    <h2 class="stitle reveal">여러 관점을<br><span class="thin">폭넓게 </span><span class="hl">통과했습니다</span></h2>
-    <p class="slead reveal">무용에서 시작했습니다. 그리고 몸을 보는 서로 다른 방식들을 하나씩 공부하며 <b>관점의 폭</b>을 넓혀왔습니다. 국내와 해외를 오가며 워크샵을 찾아다녔고, 세계 각지의 몸에 대한 철학을 직접 몸으로 경험했습니다.</p>
-
-    <div class="edu reveal">
-      <div class="edu-row">
-        <div class="yr">HIGH SCHOOL</div>
-        <div>
-          <h4>서울예술고등학교 졸업</h4>
-          <p>무용 전공. 몸을 다루는 훈련의 출발점.</p>
-        </div>
+  <section class="band make" id="make"><div class="in">
+    <h2>헬로바디가 만든 몸 돌봄</h2>
+    <p class="sub">삶마다 쓸 수 있는 시간과 방식이 다릅니다. 직접 만나는 프로그램, 언제든 보는 콘텐츠, 혼자서도 쓰는 도구 중에서 내 삶에 맞는 것을 고르세요.</p>
+    <div class="cols">
+      <div class="col">
+        <div class="col-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v7M8 11h8M9 21l3-6 3 6"/></svg></span><h3>방법<small>프로그램</small></h3></div>
+        <div class="row"><div class="t"><h4>1:1 세션</h4><span class="st on">운영 중</span></div><p>움직임 측정 후 호흡 → 자세 → 코어, 75분</p><a href="/1on1/">자세히 보기 →</a></div>
+        <div class="row"><div class="t"><h4>라이브 자세 교정</h4><span class="st on">운영 중</span></div><p>기업 출강 워크숍 · 앉는 자세 8가지 방법</p><a href="/b2b/">자세히 보기 →</a></div>
+        <div class="row"><div class="t"><h4>무릎튼튼반</h4><span class="st on">1기 운영</span></div><p>무릎 수술 후 회복 프로그램</p></div>
       </div>
-      <div class="edu-row">
-        <div class="yr">B.A.</div>
-        <div>
-          <h4>이화여자대학교 무용학 학사</h4>
-          <p>재학 중 라반 움직임 분석(LMA, Laban Movement Analysis)을 공부. 움직임을 언어와 기호로 기록하고 분석하는 관점을 익혔습니다.</p>
-        </div>
+      <div class="col">
+        <div class="col-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="#fff"/></svg></span><h3>전달<small>콘텐츠</small></h3></div>
+        <div class="row"><div class="t"><h4>인스타그램</h4><span class="st on">운영 중</span></div><p>호흡과 자세 운동 영상 · @hellobody_e</p><a href="https://www.instagram.com/hellobody_e" target="_blank" rel="noopener">인스타그램 보기 →</a></div>
+        <div class="row"><div class="t"><h4>유튜브</h4><span class="st on">운영 중</span></div><p>원리 설명과 집에서 따라 하는 세션 영상</p><a data-yt href="#" hidden>유튜브 보기 →</a></div>
       </div>
-      <div class="edu-row">
-        <div class="yr">WORKSHOP</div>
-        <div>
-          <h4>국내외 워크샵 · 창작 활동</h4>
-          <p>유럽을 비롯한 해외 워크샵에 꾸준히 참여하며 세계 정상급 무용단의 훈련을 직접 경험했습니다. 무용단마다 몸을 보는 철학이 전혀 다르다는 것을 몸으로 배웠고, 동시에 창작 활동을 이어가며 움직임을 직접 만들어왔습니다.</p>
-        </div>
-      </div>
-      <div class="edu-row">
-        <div class="yr">GRADUATE</div>
-        <div>
-          <h4>이화여자대학교 동대학원 무용학 수료</h4>
-          <p>움직임 연구를 학문의 틀 안에서 이어갔습니다.</p>
-        </div>
+      <div class="col">
+        <div class="col-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 2v20" stroke-dasharray="3 2.5"/><circle cx="12" cy="6" r="2" fill="#fff"/><circle cx="12" cy="12" r="2" fill="#fff"/><circle cx="12" cy="18" r="2" fill="#fff"/></svg></span><h3>도구<small>앱 · 테크 · 툴킷</small></h3></div>
+        <div class="row"><div class="t"><h4>AXIS 움직임 측정</h4><span class="st on">운영 중</span></div><p>1단계 카메라 측정, 스튜디오용 SaaS · 2단계 압력 측정 시제품 제작 중</p></div>
+        <div class="row"><div class="t"><h4>Body Letter</h4><span class="st soon">Coming soon</span></div><p>내 몸과 90일 동안 편지를 주고받으며 친해지고, 어떤 돌봄이 필요한지 이해하는 앱</p><a href="/store/dear-you/">자세히 보기 →</a></div>
+        <div class="row"><div class="t"><h4>툴킷</h4><span class="st on">판매 중</span></div><p>3개월 돌봄 툴킷 · 필라테스 몸 돌봄 40가지</p><a href="#store">스토어 보기 →</a></div>
       </div>
     </div>
-
-    <div class="persp reveal">
-      <div class="lab">그리고 계속 공부한 것들</div>
-      <div class="persp-tags">
-        <span class="tag">발레</span>
-        <span class="tag">요가</span>
-        <span class="tag">선무도</span>
-        <span class="tag">자이로토닉</span>
-        <span class="tag">펠든크라이스</span>
-        <span class="tag">소매틱스</span>
-        <span class="tag">필라테스</span>
-      </div>
-      <p>이 방법들은 저마다 <b>몸을 보는 방식</b>이 다릅니다. 어떤 방법은 밖에서 정답의 형태를 보고, 어떤 방법은 안에서 감각을 기준으로 삼습니다. 저는 이 둘을 <b>외부 카메라</b>와 <b>내부 카메라</b>라고 부릅니다. 각각 고유한 쓸모가 있습니다 — 이 모두를 통과했기에, 상황에 맞는 것을 고를 수 있습니다.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 02 WHY ===== -->
-<section id="why">
-  <div class="wrap">
-    <div class="num">02 — TURNING POINT</div>
-    <h2 class="stitle reveal">다섯 번의 수술이<br><span class="thin">연구의 방향을 </span><span class="hl">바꿨습니다</span></h2>
-    <p class="slead reveal">연구를 이어가던 중, 무릎 세 번과 개복 수술 두 번을 몸으로 통과했습니다. 이 경험이 <b>'회복'</b>을 제 연구의 한가운데로 데려왔습니다.</p>
-
-    <div class="turn reveal">
-      <div class="turn-q">몸의 기능이 무너지고 다시 돌아오는 과정을, <span class="hl">실감으로 알게 됐습니다.</span></div>
-      <p>수술 후에 무엇을 먹고, 어떻게 움직이고, 어떻게 관리하느냐가 이후의 삶 전체를 바꾼다는 것. 이것을 제 몸이 먼저 가르쳐줬습니다. 그때부터 제 연구는 '잘 움직이는 몸'에서 <b>'회복하는 몸'</b>으로 옮겨왔습니다.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 03 HOW ===== -->
-<section class="alt" id="how">
-  <div class="wrap">
-    <div class="num">03 — HOW I WORK</div>
-    <h2 class="stitle reveal">연구하고, 검증하고,<br><span class="thin">그리고 </span><span class="hl">번역합니다</span></h2>
-    <p class="slead reveal">제가 일하는 방식은 세 단계로 반복됩니다. 이 방식이 결과물을 만들어냅니다.</p>
-
-    <div class="why-grid reveal">
-      <div class="why-cell">
-        <div class="n">01 — 연구</div>
-        <h4>관점을 모은다</h4>
-        <p>몸을 보는 서로 다른 방식들을 수집하고 비교합니다. 선택지를 넓히는 일입니다. 관점이 많을수록 더 많은 상황에 답할 수 있습니다.</p>
-      </div>
-      <div class="why-cell">
-        <div class="n">02 — 검증</div>
-        <h4>내 몸으로 확인한다</h4>
-        <p>배운 것은 반드시 제 몸에서 먼저 시험합니다. 제 몸을 통과한 것만 다른 사람에게 전합니다.</p>
-      </div>
-      <div class="why-cell">
-        <div class="n">03 — 번역</div>
-        <h4>쉬운 말로 옮긴다</h4>
-        <p>복잡한 원리를 "어깨를 이렇게 내려요" 같은 큰 단위로 바꿉니다. 보통 사람이 즉시 따라 할 수 있어야 쓸모가 생깁니다.</p>
-      </div>
-    </div>
-
-    <div class="why-note reveal">
-      <div class="q">그래서 프로그램을 만들 때는 <span class="hl">두 가지를 먼저 설계합니다.</span></div>
-      <p><b>첫째, 그 사람이 지금 어떤 상황에 있는가.</b> 수술 직후인지, 회복기를 지나는 중인지, 일상으로 돌아가는 길인지에 따라 필요한 것이 달라집니다.</p>
-      <p><b>둘째, 어떤 과정으로 어떤 경험을 하게 할 것인가.</b> 무슨 동작을 하느냐보다, 그 과정에서 무엇을 느끼고 무엇을 알게 되는지가 몸을 바꿉니다. 그래서 회복기의 몸에는 호흡을 먼저 두고, 그다음 정렬을, 그다음 순환을 놓습니다 — 다양한 관점 중에서 그 상황에 맞는 것을 골라 배치하는 일입니다.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 03 WHAT ===== -->
-<section id="what">
-  <div class="wrap">
-    <div class="num">04 — WHAT I MAKE</div>
-    <h2 class="stitle reveal">연구는<br><span class="thin">이런 것들로 </span><span class="hl">나옵니다</span></h2>
-    <p class="slead reveal">연구한 것은 사람들이 실제로 쓸 수 있는 형태로 만듭니다. 생각을 형태로 옮기는 일까지가 제 연구입니다.</p>
-
-    <div class="prods reveal">
-      <div class="prod">
-        <div class="pn">PRODUCT 01</div>
-        <h3>AXIS</h3>
-        <div class="kind">MEASUREMENT SYSTEM</div>
-        <p>회복이 필요한 몸의 정렬을 운동하는 동작 중에 측정하는 시스템. 움직이는 순간을 봅니다. 밖에서 재고(측정), 그 느낌을 안에서 알게 하는(인지) 구조입니다.</p>
-        <div class="meta">스마트폰 기반 · 측정 → 인지 → 움직임</div>
-      </div>
-      <div class="prod">
-        <div class="pn">PRODUCT 02</div>
-        <h3>무릎 튼튼반</h3>
-        <div class="kind">RECOVERY PROGRAM</div>
-        <p>무릎 수술 후 회복기의 시니어를 위한 프로그램. 호흡 → 정렬 → 순환의 순서로 원리를 배치했습니다. 현장에서 직접 운영하며 검증하고 있습니다.</p>
-        <div class="meta"><b>1기 진행</b> · 헬스엔젤스 필라테스 옥련점</div>
-      </div>
-      <a class="prod" href="https://www.instagram.com/hellobody_e" target="_blank" rel="noopener">
-        <div class="pn">PRODUCT 03</div>
-        <h3>인스타그램 콘텐츠</h3>
-        <div class="kind">CONTENT · @HELLOBODY_E</div>
-        <p>복잡한 원리를 3분짜리 쉬운 운동으로 '번역'한 콘텐츠. 누구나 아는 쉬운 말로, 큰 단위로 전달합니다. 시장이 즉시 반응했습니다.</p>
-        <div class="go">인스타그램에서 보기 →</div>
-        <div class="meta">3주간 <b>팔로워 2만+</b> 증가</div>
+  </div></section>
+  <section class="band" id="store"><div class="in">
+    <h2>집에서 바로 시작하는 도구</h2>
+    <p class="sub">헬로바디의 방법을 매일 곁에 두고 쓸 수 있게 만들었습니다.</p>
+    <div class="store">
+      <a class="prod" href="/store/care/">
+        <div class="art img"><img src="/store/img/care-photo-hero.jpg" alt="돌봄 포스터 네 장과 가이드를 펼쳐 놓은 사진" loading="lazy" width="933" height="1400"></div>
+        <div class="body"><span class="st on">판매 중</span><h3>3개월 돌봄 툴킷</h3><p>숨 · 어깨 · 발 · 얼굴. 포스터에 스티커를 붙이며 하루 몇 분, 3개월 동안 나에게 인사합니다.</p>
+          <span class="buy go">자세히 보고 구매하기</span></div>
       </a>
-      <div class="prod">
-        <div class="pn">PRODUCT 04</div>
-        <h3>돌봄 시리즈</h3>
-        <div class="kind">CONTENT SERIES</div>
-        <p>회복기를 지나는 몸을 위한 콘텐츠 시리즈. 매일 조금씩 따라갈 수 있는 형태로 구성했습니다.</p>
-        <div class="meta">진행 중</div>
+      <a class="prod" href="/store/forty/">
+        <div class="art img"><img src="/store/img/forty-40grid.jpg" alt="필라테스 몸 돌봄 40가지, 40장 카드 그림 전체" loading="lazy" width="1274" height="1800"></div>
+        <div class="body"><span class="st on">포스터 판매 중</span><h3>필라테스 몸 돌봄 40가지</h3><p>몸의 변화를 만드는 마흔 가지 말. 네 단계 포스터와 카드(출시 예정).</p>
+          <span class="buy go">자세히 보고 구매하기</span></div>
+      </a>
+      <a class="prod" href="/store/dear-you/">
+        <div class="art img fit"><img src="/store/img/dearyou-app-3.webp" alt="Body Letter 앱 화면: 몸에서 온 10번째 편지" loading="lazy" width="700" height="1426"></div>
+        <div class="body"><span class="st soon">Coming soon</span><h3>Body Letter 앱</h3><p>내 몸과 90일 동안 편지를 주고받으며 친해지고, 어떤 돌봄이 필요한지 이해해요.</p>
+          <span class="buy line">자세히 보기</span></div>
+      </a>
+    </div>
+  </div></section>
+  <section class="band order" id="order"><div class="in">
+    <h2>이 솔루션은 연구에서 나왔습니다</h2>
+    <p class="sub">여러 움직임 메소드를 연구해 찾은 기준입니다. 몸을 돌봄의 영역으로 보고, 이 순서를 지킵니다.</p>
+    <div class="steps">
+      <div class="step"><div class="w">호흡<small>먼저</small></div><p>살아가는 데 가장 기본인 호흡을 먼저 세웁니다.</p></div>
+      <div class="step"><div class="w">정렬<small>그다음</small></div><p>정렬을 가장 정밀하게 다룹니다. 바르게 놓인 몸 위에서 움직임이 제 역할을 합니다.</p></div>
+      <div class="step"><div class="w">근육<small>그 위에</small></div><p>속근육과 겉근육은 호흡과 정렬이 선 다음에 쌓습니다.</p></div>
+    </div>
+    <div class="note-w"><b>여러 메소드를 연구하고, 조합합니다</b><p style="margin-top:6px;opacity:.9">발레 · 현대무용 · 라바노테이션 · 펠덴크라이스 · 필라테스 · 자이로토닉 · 요가 · 선무도</p></div>
+  </div></section>
+  <section class="band" id="people"><div class="in">
+    <h2>사람마다 다가가는 순서가 다릅니다</h2>
+    <p class="sub">처음 만나면 네 가지를 살피고, 답에 따라 방법과 순서를 바꿉니다.</p>
+    <div class="people">
+      <div class="tile"><h3>운동 경험</h3><div class="sw"><span>하고 있다</span><span>처음이다</span></div></div>
+      <div class="tile"><h3>수술 · 시술</h3><div class="sw"><span>받은 적 있다</span><span>없다</span></div></div>
+      <div class="tile"><h3>쓸 수 있는 시간</h3><div class="sw"><span>충분하다</span><span>짧다</span></div></div>
+      <div class="tile"><h3>몸 감각</h3><div class="sw"><span>잘 느낀다</span><span>아직 낯설다</span></div></div>
+    </div>
+    <div class="lead-note"><span class="dot"></span><div><b>처음인 사람에게는 "나도 할 만하다"가 먼저입니다</b><p>시작의 문턱을 낮추는 데서 출발합니다. 그래서 헬로바디의 입구는 여러 개입니다.</p></div></div>
+  </div></section>
+  <section class="band make" id="why"><div class="in">
+    <h2>연구는 이 질문에서 시작했습니다</h2>
+    <p class="sub">지금도 이어가는 질문들입니다. 답을 찾는 대로 새로운 몸 돌봄으로 만들어 갑니다.</p>
+    <div class="qgrid">
+      <div class="q big"><span class="mark">Q</span><h3>나의 일상 안에서, 내 몸을 어떻게 돌볼 수 있을까?</h3><p>사람마다 삶이 다르고 일상도 다릅니다. 몸을 돌보는 방법도 개인의 하루에 맞아야 합니다.</p></div>
+      <div class="q big"><span class="mark">Q</span><h3>운동을 한다면, 그 시간을 어떻게 보내야 할까?</h3><p>동작을 하면 몸이 좋아진다는 것에서 한 걸음 더 나아가, 어떤 생각으로 내 몸을 단련할 것인가를 묻습니다.</p></div>
+      <div class="q"><span class="mark">Q</span><h3>그러려면 어떤 운동 방법을 써야 할까?</h3></div>
+      <div class="q"><span class="mark">Q</span><h3>여러 메소드는 몸을 어떻게 바라보고, 무엇을 제안할까?</h3></div>
+      <div class="q"><span class="mark">Q</span><h3>현대인에게는 어떤 조합이 가장 잘 맞을까?</h3></div>
+      <div class="q"><span class="mark">Q</span><h3>몸 돌봄의 관점에서, 현대인은 어떤 유형으로 나눌 수 있을까?</h3></div>
+    </div>
+  </div></section>
+  <section class="band" id="about" style="padding-top:0"><div class="in">
+    <div class="nums">
+      <div><b>30년</b><span>움직임 연구</span></div>
+      <div><b>88회</b><span>기업 · 기관 워크숍 직접 진행</span></div>
+      <div><b>2,936명</b><span>워크숍 참여 인원</span></div>
+    </div>
+    <div class="about">
+      <div>
+        <h2>유현지<span style="font-size:.55em;color:var(--muted);margin-left:10px">헬로바디 대표</span></h2>
+        <p class="sub">무용에서 시작해 몸을 보는 서로 다른 방식들을 하나씩 공부해 왔습니다. 배운 것은 먼저 제 몸으로 확인하고, 누구나 따라 할 수 있는 쉬운 말로 옮깁니다.</p>
+        <ul class="tl">
+          <li><span class="y">교육</span><span>서울예술고등학교, 이화여자대학교 무용과 졸업, 동대학원 무용학 수료</span></li>
+          <li><span class="y">연구</span><span>라반 움직임 분석(LMA) · 라바노테이션, 국내외 워크숍과 창작 활동</span></li>
+          <li><span class="y">2016–2020</span><span>(주)인생도서관 공동창업 · 기업 · 기관 워크숍 진행</span></li>
+          <li><span class="y">2021–2023</span><span>로얄초경 · 텅스텐 신소재 개발</span></li>
+          <li><span class="y">현재</span><span>헬로바디 대표 · 헬스엔젤스 필라테스 옥련점 운영 · AXIS 개발</span></li>
+        </ul>
+        <div class="pills"><span>발레</span><span>현대무용</span><span>한국무용</span><span>펠덴크라이스</span><span>소매틱스</span><span>필라테스</span><span>자이로토닉</span><span>요가</span><span>선무도</span></div>
+      </div>
+      <div class="turn">
+        <h3>다섯 번의 수술이<br>연구를 <b>회복</b>으로 데려왔습니다</h3>
+        <p>무릎 세 번과 개복 두 번. 몸의 기능이 무너지고 다시 돌아오는 과정을 실감으로 알게 되면서, 연구는 '잘 움직이는 몸'에서 '회복하고 돌보는 몸'으로 옮겨 왔습니다.</p>
+        <div class="cams"><div><b>외부 카메라</b>밖에서 정답의 형태를 보는 관점</div><div><b>내부 카메라</b>안에서 감각을 기준으로 삼는 관점</div></div>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ===== 04 CONTINUE ===== -->
-<section class="alt">
-  <div class="wrap">
-    <div class="num">05 — WHAT'S NEXT</div>
-    <h2 class="stitle reveal">계속 만듭니다</h2>
-    <div class="cont-inner">
-      <div class="reveal">
-        <p>만들어본 것에서 다시 질문이 생기고, 그 질문이 다음 연구가 됩니다. <b>연구 → 검증 → 번역 → 결과물</b>, 그리고 다시 연구로.</p>
-        <p>지금까지 네 개를 만들었고, 다음 것을 준비하고 있습니다. 몸에 대한 질문이 남아 있는 한 계속될 일입니다.</p>
-      </div>
-      <div class="reveal">
-        <svg class="loop" viewBox="0 0 420 300" role="img" aria-label="연구, 검증, 번역, 결과물이 순환하는 다이어그램">
-          <path d="M 262.4 59.0 A 105 105 0 0 1 301.0 97.6" fill="none" stroke="#8C6F35" stroke-width="1.4" stroke-dasharray="4 5"/>
-          <path d="M 301.0 202.4 A 105 105 0 0 1 262.4 241.0" fill="none" stroke="#8C6F35" stroke-width="1.4" stroke-dasharray="4 5"/>
-          <path d="M 157.6 241.0 A 105 105 0 0 1 119.0 202.4" fill="none" stroke="#8C6F35" stroke-width="1.4" stroke-dasharray="4 5"/>
-          <path d="M 119.0 97.6 A 105 105 0 0 1 157.6 59.0" fill="none" stroke="#8C6F35" stroke-width="1.4" stroke-dasharray="4 5"/>
-          <polygon points="301,98 290,90 300,84" fill="#8C6F35"/>
-          <polygon points="262,241 270,230 276,240" fill="#8C6F35"/>
-          <polygon points="119,202 130,210 120,216" fill="#8C6F35"/>
-          <polygon points="158,59 150,70 144,60" fill="#8C6F35"/>
-          <g font-family="'Noto Sans KR',sans-serif" text-anchor="middle">
-            <circle cx="210" cy="45" r="42" fill="#A8382B"/>
-            <text x="210" y="52" font-size="16" font-weight="900" fill="#FFFFFF">연구</text>
-            <circle cx="315" cy="150" r="42" fill="#FFFFFF" stroke="#1C1A16" stroke-width="1.4"/>
-            <text x="315" y="157" font-size="16" font-weight="900" fill="#1C1A16">검증</text>
-            <circle cx="210" cy="255" r="42" fill="#FFFFFF" stroke="#1C1A16" stroke-width="1.4"/>
-            <text x="210" y="262" font-size="16" font-weight="900" fill="#1C1A16">번역</text>
-            <circle cx="105" cy="150" r="42" fill="#FFFFFF" stroke="#1C1A16" stroke-width="1.4"/>
-            <text x="105" y="157" font-size="15" font-weight="900" fill="#1C1A16">결과물</text>
-          </g>
-        </svg>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== CONTACT ===== -->
-<section class="contact" id="contact">
-  <div class="wrap">
+  </div></section>
+  <section class="band make" id="contact"><div class="in">
     <h2>몸에 대해 이야기 나누고 싶다면</h2>
-    <p class="csub">인스타그램에서 매일의 기록을, 메일로는 문의를 받고 있습니다.</p>
-    <div class="btns">
-      <a class="ibtn" href="https://www.instagram.com/hellobody_e" target="_blank" rel="noopener" aria-label="인스타그램 @hellobody_e">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="2" y="2" width="20" height="20" rx="5.5"/>
-          <circle cx="12" cy="12" r="4.2"/>
-          <circle cx="17.8" cy="6.2" r="1.1" fill="currentColor" stroke="none"/>
-        </svg>
-        @HELLOBODY_E
-      </a>
-      <a class="ibtn" href="mailto:yoohyunji@gmail.com" aria-label="이메일 문의">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
-          <path d="M3 6.5l9 6.2 9-6.2"/>
-        </svg>
-        EMAIL
-      </a>
+    <div class="contact">
+      <a class="ct" href="https://www.instagram.com/hellobody_e" target="_blank" rel="noopener" style="background:#fff"><small>인스타그램 · 1:1 세션 신청</small><b>@hellobody_e</b><span>DM 보내기 →</span></a>
+      <a class="ct" href="mailto:yoohyunji@gmail.com" style="background:#fff"><small>이메일 · 협업 문의</small><b>yoohyunji@gmail.com</b><span>메일 쓰기 →</span></a>
+      <a class="ct" href="/b2b/" style="background:#fff"><small>기업 출강</small><b>라이브 자세 교정</b><span>견적 받기 →</span></a>
     </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 HELLOBODY · 유현지</span>
-    <span><a href="https://www.instagram.com/hellobody_e" target="_blank" rel="noopener" style="text-decoration:none">@HELLOBODY_E</a> · MOVEMENT RESEARCH & RECOVERY</span>
-  </div>
-</footer>
+  </div></section>
+</main>
+<footer><b>HELLOBODY</b> · 유현지 · 내 삶에 맞는 몸 돌봄 · © 2026</footer>
 
 <script>
-  const hdr=document.getElementById('hdr');
-  const onScroll=()=>hdr.classList.toggle('solid',window.scrollY>50);
-  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
-  const io=new IntersectionObserver(es=>{
-    es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})
-  },{threshold:.14});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+{
+  // 유튜브 채널 주소를 넣으면 '유튜브 보기' 링크가 나타납니다.
+  const YOUTUBE = '';
+  const yt = document.querySelector('[data-yt]');
+  if (yt && YOUTUBE) { yt.href = YOUTUBE; yt.target = '_blank'; yt.rel = 'noopener'; yt.hidden = false; }
+
+}
 </script>
 </body>
 </html>

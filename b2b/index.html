@@ -8,19 +8,19 @@
 <meta property="og:title" content="바로 변화가 보이는 라이브 자세 교정 | 헬로바디">
 <meta property="og:description" content="의자 하나로 진행하는 기업 출강 워크숍. 60분, 자동 견적.">
 <meta property="og:image" content="https://hellobody.co.kr/b2b/card.jpg">
-<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}[hidden]{display:none!important}body{word-break:keep-all;overflow-wrap:anywhere}
+</style>
 </head>
 <body>
 <title>라이브 자세 교정</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <style>
 /* Layout: single reading column, phone-first. Method (8 steps) leads, live corner is the payoff, quote form closes. */
 :root{
   --bg:#F3F6F7; --surface:#FFFFFF; --ink:#16252D; --muted:#5B6B73; --line:#D7E0E3;
   --accent:#2C6A86; --accent-soft:#E2EEF3; --live:#D2453A;
-  --display:"Gowun Batang","Noto Serif CJK KR","Nanum Myeongjo",serif;
-  --body:"Noto Sans KR","Noto Sans CJK KR",-apple-system,"Apple SD Gothic Neo",sans-serif;
+  --display:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  --body:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0F171B; --surface:#16232A; --ink:#E6EEF1; --muted:#9AAAB2; --line:#2A3A42;
@@ -476,8 +476,8 @@ document.querySelectorAll('button[data-t]').forEach(function(b){
   function today(){var d=new Date();return d.getFullYear()+'.'+String(d.getMonth()+1).padStart(2,'0')+'.'+String(d.getDate()).padStart(2,'0')}
   function wrap(ctx,text,maxW){var out=[],cur='';for(var i=0;i<text.length;i++){var t=cur+text[i];if(ctx.measureText(t).width>maxW&&cur){out.push(cur);cur=text[i]}else cur=t}if(cur)out.push(cur);return out}
   async function draw(s){
-    var F='"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo",sans-serif';
-    try{await Promise.all([document.fonts.load('400 28px "Noto Sans KR"'),document.fonts.load('700 28px "Noto Sans KR"')])}catch(e){}
+    var F='"Pretendard Variable","Apple SD Gothic Neo","Noto Sans KR",sans-serif';
+    try{await Promise.all([document.fonts.load('400 28px "Pretendard Variable"'),document.fonts.load('700 28px "Pretendard Variable"')])}catch(e){}
     var W=1240,H=1754,c=document.createElement('canvas');c.width=W;c.height=H;
     var x=c.getContext('2d'),L=110,R=W-110;
     x.fillStyle='#FFFFFF';x.fillRect(0,0,W,H);

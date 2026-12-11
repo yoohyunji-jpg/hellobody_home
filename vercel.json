@@ -54,6 +54,36 @@
       "source": "/90",
       "destination": "/app.html",
       "permanent": false
+    },
+    {
+      "source": "/q/01",
+      "destination": "https://www.youtube.com/shorts/g_8jkapCzNA",
+      "permanent": false
+    },
+    {
+      "source": "/q/02",
+      "destination": "https://www.youtube.com/shorts/3QVHFwGKaXk",
+      "permanent": false
+    },
+    {
+      "source": "/q/03",
+      "destination": "https://www.youtube.com/shorts/WMhaZYuXENE",
+      "permanent": false
+    },
+    {
+      "source": "/q/05",
+      "destination": "https://www.youtube.com/shorts/2nwrKID_4F4",
+      "permanent": false
+    },
+    {
+      "source": "/q/list",
+      "destination": "https://www.youtube.com/playlist?list=PLdddBhYjg3aY",
+      "permanent": false
+    },
+    {
+      "source": "/q/:n",
+      "destination": "/q/list",
+      "permanent": false
     }
   ]
 }

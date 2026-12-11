@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<base href="/1on1/">
+<title>헬로바디 1:1 세션</title>
+<meta name="description" content="호흡으로 풀고, 호흡을 쌓아 자세와 코어를 만드는 75분 1:1 세션. AXIS 측정과 보고서 포함, 1회 160,000원.">
+<meta property="og:title" content="헬로바디 1:1 세션 | 호흡으로 만드는 자세와 코어">
+<meta property="og:description" content="75분 · AXIS 측정 보고서 포함 · 1회 160,000원">
+<meta property="og:image" content="https://hellobody.co.kr/1on1/report-sample.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+/* VOICE: 조용하고 정확한 1:1 상담지. IDEA: 세션 한 번의 흐름을 위에서 아래로 따라가는 진행표.
+   PICTURE: 75분을 비율대로 나눈 세션 막대 + 실제 결과 카드. COLOUR/TYPE: 라이브 자세 교정 페이지와 같은 계열(청록 잉크, 붉은 포인트), 고운바탕 + 노토 산스.
+   LAYOUT: 한 줄 읽기 칼럼, 가격은 첫 화면에, 신청은 맨 아래. */
+:root{
+  --bg:#F3F6F7; --surface:#FFFFFF; --ink:#16252D; --muted:#5B6B73; --line:#D7E0E3;
+  --accent:#2C6A86; --accent-soft:#E2EEF3; --live:#D2453A;
+  --display:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  --body:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0F171B; --surface:#16232A; --ink:#E6EEF1; --muted:#9AAAB2; --line:#2A3A42;
+  --accent:#7FC0DC; --accent-soft:#1B3340; --live:#FF7A6E; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F171B; --surface:#16232A; --ink:#E6EEF1; --muted:#9AAAB2; --line:#2A3A42;
+  --accent:#7FC0DC; --accent-soft:#1B3340; --live:#FF7A6E; color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+.wrap{max-width:680px;margin:0 auto;padding-inline:20px;padding-block:32px 56px;display:flex;flex-direction:column;gap:48px}
+h1,h2,h3{font-family:var(--display);font-weight:700;text-wrap:balance;line-height:1.3;margin:0}
+h1{font-size:clamp(2rem,8vw,2.7rem)}
+h2{font-size:1.45rem;margin-bottom:12px}
+p{margin:0 0 12px}
+a{color:var(--accent)}
+.note{font-size:.92rem;color:var(--muted)}
+.eyebrow{font-size:.82rem;color:var(--muted);font-weight:500}
+.hero{display:flex;flex-direction:column;gap:12px}
+.kicker{margin:0 0 -6px;font-family:var(--display);font-size:1.1rem;color:var(--live);font-weight:700}
+.lead{font-size:1.08rem}
+.price{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:baseline;margin-top:6px;padding:16px 18px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.price b{font-family:var(--display);font-size:1.7rem;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
+.price span{color:var(--muted);font-size:.95rem;white-space:nowrap}
+
+/* session bar */
+.bar{display:flex;height:16px;border-radius:8px;overflow:hidden;gap:2px;margin:6px 0 20px}
+.bar span{background:var(--accent-soft)}
+.bar .a{background:var(--accent)}
+.bar .m{background:var(--live)}
+.steps{list-style:none;padding:0;margin:0;display:grid}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.steps .n{font-family:var(--display);font-weight:700;font-size:1.2rem;color:var(--accent);line-height:1.4}
+.steps li.meas .n{color:var(--live)}
+.steps b{display:block;font-size:1.05rem}
+.steps .d{color:var(--muted);font-size:.96rem}
+.core{margin:4px 0;padding:6px 16px 4px;border-radius:14px;background:var(--accent-soft)}
+.core-h{margin:10px 0 2px;font-family:var(--display);font-weight:700;color:var(--accent)}
+.core .steps li{border-top-color:var(--surface)}
+.core .steps b{font-family:var(--display);font-size:1.3rem}
+.tag{display:inline-block;margin-left:6px;font-size:.75rem;font-weight:700;color:var(--live);border:1px solid var(--live);border-radius:6px;padding:0 6px;vertical-align:2px}
+
+.who{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.who li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+
+.take{display:grid;gap:16px}
+.take div{padding-left:14px;border-left:2px solid var(--accent)}
+.take b{display:block}
+.shot{margin:16px 0 0;display:grid;gap:8px}
+.shot img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+.shot figcaption{font-size:.8rem;color:var(--muted)}
+
+.bio .name{font-family:var(--display);font-size:1.2rem;font-weight:700}
+.bio ul{padding-left:1.2em;margin:8px 0 0}
+
+.info{width:100%;border-collapse:collapse}
+.info th,.info td{text-align:left;padding:12px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.info th{width:7em;font-size:.88rem;color:var(--muted);font-weight:500}
+.info td.num{font-variant-numeric:tabular-nums;font-weight:700}
+
+.book{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:12px}
+.cta{display:block;text-align:center;padding:14px;border-radius:12px;background:var(--accent);color:var(--surface);font-weight:700;text-decoration:none;font-size:1.02rem}
+.cta:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:12px}
+.row small{display:block;color:var(--muted);font-size:.78rem}
+.row .v{user-select:all;font-weight:500;word-break:break-all}
+button{font:inherit;font-size:.82rem;min-height:36px;padding:6px 14px;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+.ask{font-size:.92rem;color:var(--muted);margin:0}
+.ask b{color:var(--ink)}
+footer{font-size:.8rem;color:var(--muted);text-align:center}
+body{word-break:keep-all;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">HELLOBODY · 1:1 세션</span>
+    <p class="kicker">돌아가서도 혼자 할 수 있게</p>
+    <h1>호흡으로 만드는 자세와 코어</h1>
+    <p class="lead">움직임을 측정하고, 호흡 → 자세 → 코어 순서로 몸을 다시 세웁니다. 75분 동안 내 몸에 맞는 방법을 익히고, 측정 보고서와 함께 돌아갑니다.</p>
+    <div class="price"><b>160,000원</b><span>1회 · 75분</span><span>AXIS 측정 · 보고서 포함</span></div>
+  </header>
+
+  <section>
+    <h2>75분은 이렇게 흘러갑니다</h2>
+    <div class="bar" aria-hidden="true"><span class="m" style="flex:10"></span><span class="a" style="flex:20"></span><span class="a" style="flex:15"></span><span class="a" style="flex:20"></span><span style="flex:10"></span></div>
+    <ol class="steps">
+      <li class="meas"><span class="n">1</span><div><b>AXIS 움직임 측정<span class="tag">측정</span></b><span class="d">헬로바디가 개발한 측정 시스템 AXIS로 지금 내 몸이 움직일 때 어디로 힘이 새는지 먼저 확인합니다.</span></div></li>
+    </ol>
+    <div class="core">
+      <p class="core-h">세션의 중심 · 호흡 → 자세 → 코어</p>
+      <ol class="steps">
+        <li><span class="n">2</span><div><b>호흡</b><span class="d">측정에서 드러난 긴장을 호흡으로 풀어내고, 그 위에 호흡을 하나씩 쌓아 갑니다.</span></div></li>
+        <li><span class="n">3</span><div><b>자세</b><span class="d">쌓아 올린 호흡 위에서 자세를 잡습니다. 힘이 빠진 자리에서 바른 정렬을 찾습니다.</span></div></li>
+        <li><span class="n">4</span><div><b>코어</b><span class="d">잡은 자세를 오래 받쳐 주는 코어를 만듭니다.</span></div></li>
+      </ol>
+    </div>
+    <ol class="steps" start="5">
+      <li><span class="n">5</span><div><b>혼자 하는 방법 정리</b><span class="d">호흡·자세·코어를 집에서 그대로 이어갈 수 있게 순서를 정리해 드립니다.</span></div></li>
+    </ol>
+    <p class="note" style="margin-top:12px">진행 순서와 시간은 그날 몸 상태에 맞춰 조정합니다.</p>
+  </section>
+
+  <section>
+    <h2>이런 분께 맞습니다</h2>
+    <ul class="who">
+      <li>인스타그램 영상을 따라 해 보았는데, 내가 맞게 하고 있는지 직접 확인받고 싶은 분</li>
+      <li>호흡과 자세를 한 번 제대로 배워 두고, 이후에는 혼자 꾸준히 이어가고 싶은 분</li>
+      <li>내 몸의 정렬이 지금 어떤 상태인지 측정으로 확인해 보고 싶은 분</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>세션 후에 가져가는 것</h2>
+    <div class="take">
+      <div><b>AXIS 측정 보고서</b>세션 처음에 측정한 움직임 결과를 보고서로 정리해 드립니다. 다음 측정 때 변화를 비교하는 기준이 됩니다.</div>
+      <div><b>나만의 호흡·자세·코어 순서</b>세션에서 익힌 순서를 혼자서도 따라 할 수 있게 정리해 드립니다.</div>
+    </div>
+    <figure class="shot">
+      <img src="report-sample.jpg" alt="측정 결과 카드 예시. 앉은키 3.4% 증가, 귀-어깨 기울기 17도에서 10도로 변화" width="1400" height="865" loading="lazy">
+      <figcaption>측정 결과 예시 · 변화 추이 확인용이며 의학적 진단과는 다릅니다</figcaption>
+    </figure>
+  </section>
+
+  <section class="bio">
+    <h2>진행</h2>
+    <p><span class="name">유현지</span> · 헬로바디 대표</p>
+    <p>여러 움직임 메소드를 몸으로 익히고, 그 원리를 누구나 따라 할 수 있는 언어로 옮겨 왔습니다. 호흡과 자세라는 기초 돌봄에 집중합니다.</p>
+    <ul>
+      <li>서울예술고등학교, 이화여자대학교 무용과 졸업, 동대학원 무용학 수료</li>
+      <li>발레·한국무용·현대무용, 라바노테이션·펠덴크라이스, 필라테스·자이로토닉 연구</li>
+      <li>정렬 측정 시스템 AXIS 개발</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>세션 안내</h2>
+    <table class="info">
+      <tbody>
+        <tr><th>비용</th><td class="num">1회 160,000원</td></tr>
+        <tr><th>일정</th><td>매주 일요일 오전 9시<br><span class="note">주차가 어려운 동네라 주차가 가능한 일요일 오전에 진행합니다</span></td></tr>
+        <tr><th>시간</th><td>75분</td></tr>
+        <tr><th>포함</th><td>AXIS 움직임 측정, 측정 보고서, 호흡·자세·코어 순서 정리</td></tr>
+        <tr><th>장소</th><td>헬스엔젤스 필라테스 옥련점<br><span class="note">인천 연수구 독배로 35, 7층</span><br><a href="https://map.naver.com/p/search/%EC%9D%B8%EC%B2%9C%20%EC%97%B0%EC%88%98%EA%B5%AC%20%EB%8F%85%EB%B0%B0%EB%A1%9C%2035" target="_blank" rel="noopener">네이버 지도에서 보기</a></td></tr>
+        <tr><th>준비</th><td>몸을 움직이기 편한 옷</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>신청하기</h2>
+    <div class="book">
+      <a class="cta" href="https://ig.me/m/hellobody_e" target="_blank" rel="noopener">인스타그램 DM으로 신청하기</a>
+      <p class="ask">DM에 <b>희망하는 일요일 2~3개</b>와 <b>요즘 가장 불편한 곳</b>을 적어 주시면 일정을 확인해 연락드립니다.</p>
+      <div class="row"><div><small>인스타그램</small><a class="v" href="https://www.instagram.com/hellobody_e" target="_blank" rel="noopener">@hellobody_e</a></div></div>
+    </div>
+  </section>
+
+  <footer>HELLOBODY · 호흡과 자세를 돌봅니다</footer>
+</div>
+
+</body>
+</html>
