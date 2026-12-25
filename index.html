@@ -36,6 +36,8 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:6p
 /* nav */
 .nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
 .nav .in{display:flex;align-items:center;gap:20px;padding-block:12px}
+.logo img{display:block;height:30px;width:auto}
+@media (max-width:640px){.logo img{height:22px}}
 .logo{flex:none;font-family:var(--body);font-weight:900;letter-spacing:.02em;color:var(--red);text-decoration:none}
 .links{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;margin-left:auto;padding-left:4px}
 .links::-webkit-scrollbar{display:none}
@@ -177,11 +179,12 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:6p
 footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align:center;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
 footer b{color:var(--red);font-weight:900}
 </style>
+<link rel="icon" href="/store/img/hellobody-symbol.svg" type="image/svg+xml">
 </head>
 <body>
 
 <nav class="nav" aria-label="주요 메뉴"><div class="in">
-  <a class="logo" href="#top">HELLOBODY</a>
+  <a class="logo" href="#top"><img src="/store/img/hellobody-logo.svg" alt="헬로바디 hellobody" width="140" height="30"></a>
   <div class="links"><a href="#make">만드는 것</a><a href="#store">스토어</a><a href="#order">연구</a><a href="#why">질문</a><a href="#about">소개</a><a href="#contact">문의</a></div>
   <div class="lang" aria-label="언어"><span class="on" aria-current="true">KO</span><a href="/en/" lang="en" hreflang="en">EN</a></div>
 </div></nav>
